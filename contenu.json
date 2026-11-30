@@ -1,0 +1,1704 @@
+{
+ "titre": "Le mocassin, 1 500 ans sans lacets",
+ "chapo": "D'une forêt d'Amérique à un fjord norvégien, de Harvard à Wall Street et aux lycéennes de Tokyo : d'où il vient, ses pièces, ses montages et ses cuirs, ce qu'il coûte neuf et d'occasion, la détaxe au Japon, et comment ne pas se tromper.",
+ "meta": "Cours · vêtement · 45 min",
+ "hook": "Le mocassin vient d'une forêt d'Amérique, a fait un détour par un fjord norvégien, et finit aux pieds des banquiers comme des lycéennes de Tokyo.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Un penny loafer en cuir cognac. Photo : Wikipedia-ce, CC0"
+ },
+ "chapitres": [
+  {
+   "titre": "Une chaussure, un mot",
+   "accroche": "Avant d'être la chaussure des banquiers, le mocassin était celle des chasseurs des forêts d'Amérique du Nord.",
+   "chiffre": {
+    "v": "420",
+    "t": "environ, l'année du plus ancien mocassin photographié ici, trouvé dans une grotte de l'Utah (après J.-C.)."
+   },
+   "paras": [
+    "Le mot vient du powhatan makasin, une langue algonquienne de Virginie, qui remonte lui-même à un mot plus ancien, maxkeseni. Il veut dire tout simplement : chaussure. Weston écrit que les plus anciens mocassins archéologiques ont environ 1 500 ans, d'où le titre de ce cours.",
+    "Le principe n'a presque pas changé depuis. Une seule pièce de cuir souple passe sous le pied, remonte sur les côtés et se ferme par une couture sur le dessus. Pas de semelle rapportée, pas de talon : le pied est enveloppé comme dans un gant.",
+    "Selon le terrain, la chaussure change. Les peuples des Plaines, qui marchent sur la rocaille et les cactus, cousent une semelle dure. Ceux de l'Est, qui marchent sur le sol des forêts, gardent une semelle souple. On les taille dans la peau de bison, de cerf, d'élan ou de mouflon.",
+    "Le plus ancien que tu peux voir en photo ici a été trouvé dans une grotte de l'Utah et date d'environ 420 après J.-C. Au XIXe siècle, le mocassin devient aussi une pièce de parure, couverte de perles et de broderies. Le Bata Shoe Museum, à Toronto, en conserve de très beaux exemples, comme ceux des photos plus bas.",
+    "En anglais, on distingue deux mots : le moccasin, la chaussure amérindienne et ses héritières, et le loafer, le slip-on moderne sans lacets, à bout mocassin et souvent à bride cousue. En français, on dit mocassin pour les deux, et ce cours fait pareil. La construction d'origine, elle, n'a pas disparu : Russell Moccasin, dans le Wisconsin, fabrique depuis 1898 des bottes de chasse en vrai mocassin."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot",
+     "Ce que ça désigne"
+    ],
+    "rows": [
+     [
+      "Maxkeseni",
+      "le mot proto-algonquien, « chaussure »"
+     ],
+     [
+      "Makasin",
+      "le mot powhatan de Virginie"
+     ],
+     [
+      "Moccasin",
+      "la chaussure amérindienne, d'une seule pièce de cuir"
+     ],
+     [
+      "Loafer",
+      "le slip-on moderne, sans lacets"
+     ]
+    ]
+   },
+   "note": "J.M. Weston raconte que Jacques Cartier aurait découvert ces chaussures chez les Algonquins en 1542 : c'est un récit de marque, sans source historique indépendante.",
+   "citation": "Le mot ne dit rien d'autre que « chaussure » : tout le reste, on l'a ajouté depuis.",
+   "photo": {
+    "src": "fremont.jpg",
+    "cap": "Mocassin de style Fremont, grotte de Hogup (Utah), vers 420 après J.-C., en peau et tendon. Photo : Daderot, CC0"
+   },
+   "versus": [
+    {
+     "src": "cherokee.jpg",
+     "cap": "Mocassin cherokee perlé, 1815-1840 : la parure du XIXe siècle. Photo : Daderot, CC0"
+    },
+    {
+     "src": "huron.jpg",
+     "cap": "Mocassins hurons perlés, vers 1880. Photo : Daderot, CC0"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que veut dire le mot « mocassin » à l'origine ?",
+     "options": [
+      "Cuir",
+      "Chaussure",
+      "Glisser"
+     ],
+     "bonne": 1,
+     "ok": "Tout simplement « chaussure », en langue algonquienne.",
+     "ko": "Non : il veut dire « chaussure », tout simplement."
+    },
+    {
+     "q": "Les peuples de l'Est, qui marchent sur le sol des forêts, gardent une semelle souple.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : semelle souple dans les forêts, semelle dure dans la rocaille des Plaines.",
+     "ko": "C'est vrai : les peuples de l'Est gardent une semelle souple, ceux des Plaines cousent une semelle dure."
+    },
+    {
+     "q": "Quelle semelle cousent les peuples des Plaines, qui marchent sur la rocaille et les cactus ?",
+     "options": [
+      "Une semelle de bois",
+      "Une semelle dure",
+      "Aucune semelle"
+     ],
+     "bonne": 1,
+     "ok": "Une semelle dure, pour la rocaille et les cactus.",
+     "ko": "Non : ils cousent une semelle dure, adaptée à la rocaille."
+    }
+   ]
+  },
+  {
+   "titre": "Anatomie d'un mocassin",
+   "accroche": "Un mocassin n'a pas de lacets, donc presque pas de pièces : c'est pour ça que chacune compte.",
+   "chiffre": {
+    "v": "0 œillet",
+    "t": "c'est ce que compte un mocassin : pas de lacets, rien à serrer, tout se joue dans la forme et la couture."
+   },
+   "paras": [
+    "Commence par le dessus, que les cordonniers appellent la tige. Son avant, l'empeigne (vamp en anglais), est la zone qui plie quand tu marches : c'est là que le cuir se marque le plus. Les côtés et l'arrière forment les quartiers, et un renfort de cuir cousu à l'intérieur, le contrefort, soutient le talon.",
+    "La signature du mocassin, c'est la couture en U qui entoure le bout, sur le dessus : le plateau, aussi appelé apron ou moc toe en anglais. Regarde la photo de ce chapitre : elle court tout le long du bout, en daim. C'est elle que tu cherches pour reconnaître une construction de type mocassin. Sur certaines bottes de travail, la même couture en U fait le tour du bout : tu la verras plus bas, au chapitre des montages.",
+    "Par-dessus, la décoration dit quel mocassin tu as. La bride (strap, ou selle) est une bande de cuir en travers du pied ; quand elle porte une fente en losange, c'est un penny loafer, et cette fente s'appelle le penny keeper. Des pampilles de cuir font un tassel loafer, une barre de métal un Horsebit, et rien du tout un Venetian.",
+    "Dessous, tout s'empile. La première (insole) est en cuir souple sur une chaussure habillée, et entre elle et la semelle de marche (outsole) il peut y avoir une couche de liège pour le confort. Quand la semelle est cousue sur une bande de cuir qui dépasse sur le bord, la trépointe (welt), le montage est un Goodyear. Le talon, lui, reste bas sur un mocassin.",
+    "Tout cela se tend sur une forme (last en anglais), un volume sculpté, en bois, autour duquel on tire la tige. Quand une marque parle de « sa forme », elle parle de ça."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "En deux mots"
+    ],
+    "rows": [
+     [
+      "Empeigne (vamp)",
+      "l'avant du dessus, celle qui plie"
+     ],
+     [
+      "Quartiers",
+      "les côtés et l'arrière"
+     ],
+     [
+      "Plateau (moc toe)",
+      "la couture en U sur le bout"
+     ],
+     [
+      "Bride (strap)",
+      "la bande de cuir en travers"
+     ],
+     [
+      "Penny keeper",
+      "la fente en losange de la bride"
+     ],
+     [
+      "Contrefort",
+      "le renfort de cuir qui tient le talon"
+     ],
+     [
+      "Trépointe (welt)",
+      "la bande où se coud la semelle"
+     ]
+    ]
+   },
+   "note": "Les guides ne tracent pas tous la limite entre l'empeigne et le reste du dessus au même endroit : retiens l'idée, pas la frontière exacte. Les mots français et anglais ne se recouvrent pas toujours pièce à pièce.",
+   "citation": "Pas de lacets, donc rien pour rattraper un défaut : tout se joue dans la forme, la couture et le talon.",
+   "photo": {
+    "src": "tods.jpg",
+    "cap": "Un loafer à pampilles en daim beige : la couture en U du plateau fait tout le tour du bout, et la première porte la marque Tod's. Photo : Peachyeung316, CC BY-SA 4.0"
+   },
+   "quiz": [
+    {
+     "q": "Quel est l'intrus sur un mocassin classique ?",
+     "options": [
+      "La bride",
+      "Les pampilles",
+      "Les œillets"
+     ],
+     "bonne": 2,
+     "ok": "Les œillets servent à passer des lacets : un mocassin n'en a pas.",
+     "ko": "Non : l'intrus, ce sont les œillets, faits pour les lacets. La bride et les pampilles sont des décors de mocassin."
+    },
+    {
+     "q": "La fente en losange d'un penny loafer s'appelle le penny keeper.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : penny keeper, la fente qui retient la pièce.",
+     "ko": "C'est vrai : cette fente s'appelle le penny keeper."
+    },
+    {
+     "q": "À quoi sert le contrefort ?",
+     "options": [
+      "À fermer la chaussure",
+      "À tenir le talon",
+      "À décorer la bride"
+     ],
+     "bonne": 1,
+     "ok": "C'est un renfort de cuir à l'intérieur qui soutient le talon.",
+     "ko": "Non : le contrefort est un renfort de cuir qui soutient le talon."
+    }
+   ]
+  },
+  {
+   "titre": "Le détour par la Norvège",
+   "accroche": "Le vrai ancêtre du penny loafer ne vient pas d'Amérique. Il vient d'un village de fjord.",
+   "chiffre": {
+    "v": "2 boutiques",
+    "t": "de Londres vendaient la chaussure d'Aurland entre les deux guerres, avant les stations chic d'Europe."
+   },
+   "paras": [
+    "Nils Gregoriusson Tveranger naît en 1874 à Aurland, au bord d'un fjord de l'ouest norvégien. Adolescent, il part apprendre la cordonnerie en Amérique du Nord, où il reste jusqu'à ses 20 ans environ ; une autre source parle de Boston, entre 1891 et 1894. Il y voit les mocassins iroquois et remarque qu'ils ressemblent à la tese, la chaussure basse des pêcheurs et des montagnards de chez lui.",
+    "Rentré à Aurland vers 1894, il fusionne les deux. Sa première version sort en 1908, sous le nom de National, encore avec des lacets. Elle reçoit un diplôme à l'exposition de Bergen en 1910, et Tveranger obtient aussi une protection de modèle.",
+    "Vers 1930, la chaussure d'Aurland perd ses lacets et gagne une bride en travers du pied, percée d'une découpe en losange, purement décorative. Tu reconnais le dessin : c'est exactement celui d'un penny loafer. Le talon est aussi réduit par rapport à celui de la tese, la chaussure dont elle s'inspire.",
+    "Entre les deux guerres, des Anglais et des Américains venus pêcher le saumon à Aurland la rapportent chez eux. Deux boutiques de Londres la vendent, puis les stations chic d'Europe. Aux États-Unis, on l'appelle Norwegian moccasin.",
+    "Nils Tveranger a vécu de 1874 à 1953. Son usine, Aurland Skofabrikk, existe toujours et abrite un petit musée vivant, un économusée. Un article de presse touristique cite un prix moyen d'environ 400 $ la paire."
+   ],
+   "tableau": {
+    "cols": [
+     "Date",
+     "Ce qui se passe"
+    ],
+    "rows": [
+     [
+      "Vers 1894",
+      "Tveranger rentre d'Amérique à Aurland"
+     ],
+     [
+      "1908",
+      "Première version, « National », avec lacets"
+     ],
+     [
+      "1910",
+      "Diplôme à l'exposition de Bergen"
+     ],
+     [
+      "Vers 1930",
+      "Plus de lacets : bride et losange"
+     ],
+     [
+      "Entre-deux-guerres",
+      "Les pêcheurs anglo-saxons la rapportent"
+     ]
+    ]
+   },
+   "note": "La date de la version sans lacets varie : vers 1930 pour l'encyclopédie norvégienne, 1926 pour une source touristique. Le prix de 400 $ vient d'un seul article, pas du site de l'usine.",
+   "citation": "Le losange du penny loafer existait déjà dans un village de fjord.",
+   "photo": {
+    "src": "aurland.jpg",
+    "cap": "Une paire de chaussures d'Aurland, photo d'archive de la Bibliothèque nationale de Norvège. Auteur inconnu, domaine public"
+   },
+   "quiz": [
+    {
+     "q": "Quel cordonnier a créé la chaussure d'Aurland ?",
+     "options": [
+      "Nils Tveranger",
+      "Paul Sperry",
+      "Henri Bendel"
+     ],
+     "bonne": 0,
+     "ok": "Un Norvégien formé en Amérique du Nord, rentré au pays vers 1894.",
+     "ko": "Non : c'est Nils Tveranger, cordonnier d'Aurland formé en Amérique."
+    },
+    {
+     "q": "La chaussure d'Aurland a toujours été sans lacets.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : la première version de 1908 avait des lacets et des œillets.",
+     "ko": "C'est faux : la version de 1908, « National », avait encore des lacets."
+    },
+    {
+     "q": "Pourquoi des Anglo-Saxons ont-ils découvert la chaussure d'Aurland ?",
+     "options": [
+      "Ils y construisaient des bateaux",
+      "Ils venaient y pêcher le saumon",
+      "Ils y étudiaient la cordonnerie"
+     ],
+     "bonne": 1,
+     "ok": "Des pêcheurs britanniques et américains l'ont rapportée chez eux.",
+     "ko": "Non : ils venaient pêcher le saumon, et l'ont rapportée dans leurs valises."
+    }
+   ]
+  },
+  {
+   "titre": "Weejuns",
+   "accroche": "En 1936, une marque du Maine transforme une chaussure de pêcheur norvégien en uniforme des campus américains.",
+   "chiffre": {
+    "v": "6,50 $",
+    "t": "le prix de la paire dans la première publicité des Weejuns, le 27 mai 1936."
+   },
+   "paras": [
+    "La version la plus souvent racontée passe par le magazine Esquire. Un journaliste repère la chaussure norvégienne à Palm Beach, en Floride. Le rédacteur en chef, Arnold Gingrich, cherche un fabricant américain avec le grand magasin new-yorkais Rogers Peet. John R. Bass, fils du fondateur de G.H. Bass, accepte.",
+    "Le nom est trouvé à l'oreille : Weejun, c'est Norwegian prononcé à l'américaine. La première publicité paraît dans le New York Herald Tribune avec un slogan à trois temps : vu d'abord à Palm Beach, d'abord chez Rogers Peet, premier arrivage épuisé.",
+    "Entre 1936 et les années 1940, les Weejuns se vendent dans les boutiques des campus de la côte Est et des country clubs. Dans les années 1950, elles deviennent la chaussure des étudiants de l'Ivy League.",
+    "Le mot loafer, lui, est déposé dès 1933 par la Spaulding Leather Company, dans le New Hampshire. Et à Londres, un bottier, Raymond Lewis Wildsmith, revendique un premier loafer dessiné en 1926 pour le futur roi George VI, comme chaussure d'intérieur. Une autre histoire, non prouvée, relie le mot loafer à une photo d'Esquire des années 1930 : des paysans norvégiens en chaussures sans lacets, dans la zone où les vaches attendent avant la traite, qu'on appelle loafing.",
+    "G.H. Bass a été fondée en 1876 par George Henry Bass, dans le Maine, et fabriquait depuis 1906 des chaussures de travail de style mocassin. Elle a fermé son usine américaine en 1998, après 122 ans. Elle a appartenu à Chesebrough-Ponds de 1978 à 1987, puis à PVH jusqu'en 2013, avant G-III ; Tommy Hilfiger a signé une collection avec Bass en 2011. Sur son site américain, une Larson Weejuns penny loafer s'affichait à 97,98 $ le 29/11/2026."
+   ],
+   "tableau": {
+    "cols": [
+     "Détail",
+     "Ce qu'on sait"
+    ],
+    "rows": [
+     [
+      "Nom",
+      "Weejun, de « Norwegian » à l'américaine"
+     ],
+     [
+      "Première pub",
+      "27 mai 1936, New York Herald Tribune"
+     ],
+     [
+      "Prix",
+      "6,50 $ la paire"
+     ],
+     [
+      "Qui",
+      "John R. Bass, fils du fondateur"
+     ],
+     [
+      "Partenaires",
+      "Esquire et le magasin Rogers Peet"
+     ]
+    ]
+   },
+   "note": "Plusieurs récits coexistent sur la façon dont Bass a découvert la chaussure, et certaines sources datent le Weejun de 1936 plutôt que 1934. Le prix de 97,98 $ vient du site américain de Bass : aucun site européen lisible.",
+   "citation": "« Je ne pensais pas que ça marcherait : ça ressemblait à une pantoufle à porter dehors. » John Bass",
+   "quiz": [
+    {
+     "q": "D'où vient le nom « Weejun » ?",
+     "options": [
+      "De Wilton, la ville de Bass",
+      "De « Norwegian »",
+      "De Weston"
+     ],
+     "bonne": 1,
+     "ok": "Norwegian, prononcé à l'américaine.",
+     "ko": "Non : c'est « Norwegian » prononcé à l'américaine."
+    },
+    {
+     "q": "En quelle année Bass lance-t-il le Weejun, selon la date la plus citée ?",
+     "options": [
+      "1936",
+      "1946",
+      "1953"
+     ],
+     "bonne": 0,
+     "ok": "Première pub le 27 mai 1936, à 6,50 $.",
+     "ko": "Non : 1936, avec une première pub à 6,50 $."
+    },
+    {
+     "q": "Quel est l'intrus dans l'histoire des Weejuns ?",
+     "options": [
+      "Palm Beach",
+      "Rogers Peet",
+      "Limoges"
+     ],
+     "bonne": 2,
+     "ok": "Limoges est la ville de Weston, pas des Weejuns.",
+     "ko": "Non : Limoges est la ville de J.M. Weston. Palm Beach et Rogers Peet font partie de l'histoire des Weejuns."
+    }
+   ]
+  },
+  {
+   "titre": "L'histoire du penny",
+   "accroche": "Tout le monde connaît la légende de la pièce pour téléphoner. Elle est presque sûrement fausse.",
+   "chiffre": {
+    "v": "10 cents",
+    "t": "la pièce qu'acceptaient les cabines Bell, pas le penny à un cent : de quoi douter de la légende."
+   },
+   "paras": [
+    "La fente en losange est là dès la chaussure norvégienne, pour décorer. Ce sont des étudiants américains des années 1950 qui ont pris l'habitude d'y glisser une pièce d'un cent, un penny. Le nom penny loafer s'impose vers le milieu des années 1950 ; Weejun reste le nom du modèle chez Bass. Les deux mots désignent donc presque le même objet : l'un vient de la rue, l'autre de la marque.",
+    "La légende veut qu'on garde la pièce pour appeler d'une cabine en cas d'urgence. Problème : pendant presque toute la période, un appel coûtait plus de deux cents, et les cabines du réseau Bell n'acceptaient pas les pennies. Elles prenaient des pièces de dix cents.",
+    "L'explication la plus probable est plus bête : c'était une mode, et la pièce de cuivre brillait joliment sur le cuir. La pratique est réelle, la raison officielle est une légende. Le Gentleman's Gazette retient la même explication : une mode, plutôt qu'un usage pratique.",
+    "Le penny de Bass n'est pas une copie de la chaussure norvégienne : il a un bout plus resserré et une finition plus habillée. Une vingtaine d'années après l'original apparaît une variante épaisse, la Beefroll, mais la découpe reste en losange, comme sur la chaussure d'Aurland.",
+    "Dans l'échelle des chaussures, le penny se range juste sous le tassel, et c'est l'un des loafers les plus polyvalents, selon le Gentleman's Gazette. Il va avec un chino, du velours côtelé, de la flanelle, et du lin ou du seersucker l'été. Il est plus habillé qu'une chaussure bateau ou qu'une espadrille, mais moins qu'une chaussure à lacets."
+   ],
+   "tableau": {
+    "cols": [
+     "Version",
+     "Ce qu'on dit"
+    ],
+    "rows": [
+     [
+      "La légende",
+      "on garde un penny pour téléphoner"
+     ],
+     [
+      "Problème 1",
+      "un appel coûtait plus de 2 cents"
+     ],
+     [
+      "Problème 2",
+      "les cabines Bell prenaient des dix cents"
+     ],
+     [
+      "Plus probable",
+      "une mode : le cuivre brille sur le cuir"
+     ]
+    ]
+   },
+   "note": "L'origine exacte de la pratique reste inconnue : les sources racontent une mode d'étudiants, sans en citer l'inventeur.",
+   "citation": "La pièce dans la fente est vraie. La raison officielle est une légende.",
+   "photo": {
+    "src": "penny.jpg",
+    "cap": "La bride d'un penny loafer brun et sa découpe en losange, héritée de la chaussure d'Aurland. Photo : Robert Sheie, CC BY 2.0"
+   },
+   "quiz": [
+    {
+     "q": "Pourquoi la légende du penny pour téléphoner est-elle douteuse ?",
+     "options": [
+      "Les cabines Bell ne prenaient pas les pennies",
+      "Les étudiants n'avaient pas de pièces",
+      "La fente est apparue en 1990"
+     ],
+     "bonne": 0,
+     "ok": "Les cabines prenaient des pièces de dix cents, et un appel coûtait plus de deux cents.",
+     "ko": "Non : les cabines Bell n'acceptaient pas les pennies, elles prenaient des pièces de dix cents."
+    },
+    {
+     "q": "La fente en losange a été inventée par les étudiants américains.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : elle existe dès la chaussure norvégienne. Les étudiants y ont glissé la pièce.",
+     "ko": "C'est faux : la fente existait déjà sur la chaussure d'Aurland. Les étudiants y ont seulement glissé une pièce."
+    },
+    {
+     "q": "Dans quelle décennie les étudiants américains prennent-ils l'habitude de glisser un penny dans la fente ?",
+     "options": [
+      "Années 1930",
+      "Années 1950",
+      "Années 1980"
+     ],
+     "bonne": 1,
+     "ok": "Dans les années 1950 : le nom penny loafer s'impose vers le milieu de la décennie.",
+     "ko": "Non : dans les années 1950."
+    }
+   ]
+  },
+  {
+   "titre": "Le mors de Gucci",
+   "accroche": "Gucci a pris le mocassin des étudiants américains, l'a fait en noir, lui a ajouté un mors de cheval, et l'a vendu à Wall Street.",
+   "chiffre": {
+    "v": "84 000",
+    "t": "paires de loafers vendues par Gucci dans ses seules boutiques américaines en 1969."
+   },
+   "paras": [
+    "Le Horsebit est un hommage à l'équitation : la barre de métal doré reprend le mors qu'on met dans la bouche du cheval. Selon la maison, il naît en 1953, l'année où Aldo Gucci ouvre à New York, en réponse aux Weejuns que portent les jeunes Américains aisés. Son bureau new-yorkais ouvre au Savoy-Plaza, sur la 58e rue Est.",
+    "Gucci change trois choses : le noir, alors que les loafers sont surtout bruns, une forme en amande et un cuir léger. Le modèle 175 pour homme coûte environ 14 $ à ses débuts, le 360 est pour femme, et le 350 existe en sept couleurs.",
+    "Le mors n'est pas un hasard : Guccio Gucci, le fondateur, avait travaillé comme porteur au Savoy, à Londres, et la maison aime l'équitation. Selon le magazine Tatler, le Horsebit de 1953 est créé par ses fils Aldo, Rodolfo et Vasco. Le Gentleman's Gazette date, lui, le mors doré de 1968.",
+    "Dans les années 1970, c'est presque l'uniforme de Wall Street. Jackie Kennedy, Sophia Loren et Jane Birkin le portent ; Dustin Hoffman aussi, dans Kramer contre Kramer en 1979. Le mocassin défile à Paris en 1972, et Jodie Foster est photographiée en skate avec en 1977.",
+    "Dans les années 1990, Tom Ford le relance quand il prend la direction artistique de la maison, en 1994. Gucci ouvre même un musée à Florence en 2011, pour ses 90 ans. Mais la mode ne fait pas tout : son chiffre d'affaires passe de 10,5 Md€ en 2022 à 7,65 Md€ en 2024."
+   ],
+   "tableau": {
+    "cols": [
+     "Élément",
+     "Ce que dit la maison"
+    ],
+    "rows": [
+     [
+      "Création",
+      "1953, selon Gucci"
+     ],
+     [
+      "Pourquoi",
+      "répondre aux Weejuns des Américains aisés"
+     ],
+     [
+      "Couleur",
+      "noir, alors que les loafers sont bruns"
+     ],
+     [
+      "Décor",
+      "un mors de cheval en métal doré"
+     ],
+     [
+      "Modèle 175",
+      "environ 14 $ à ses débuts"
+     ]
+    ]
+   },
+   "note": "Les dates divergent : 1953 pour Gucci, 1952, 1966 ou 1968 pour d'autres sources. Son entrée dans la collection d'un musée new-yorkais en 1985, MoMA ou Met selon les sources, n'a pas pu être vérifiée.",
+   "citation": "Gucci n'a pas inventé le mocassin : il l'a mis en noir, puis lui a ajouté un mors.",
+   "quiz": [
+    {
+     "q": "Que représente la barre métallique du Horsebit ?",
+     "options": [
+      "Un étrier",
+      "Un mors de cheval",
+      "Une boucle de ceinture"
+     ],
+     "bonne": 1,
+     "ok": "Le mors, qu'on met dans la bouche du cheval.",
+     "ko": "Non : c'est un mors de cheval, hommage à l'équitation."
+    },
+    {
+     "q": "Combien de paires Gucci a-t-il vendues aux États-Unis en 1969 ?",
+     "options": [
+      "8 400",
+      "84 000",
+      "840 000"
+     ],
+     "bonne": 1,
+     "ok": "Rien que dans ses boutiques américaines.",
+     "ko": "Non : 84 000, rien que dans ses boutiques américaines."
+    },
+    {
+     "q": "À l'origine, le Horsebit de Gucci était brun, comme les autres loafers.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : Gucci le fait en noir, alors que les loafers sont surtout bruns.",
+     "ko": "C'est faux : Gucci le fait en noir, ce qui le distingue des loafers bruns de l'époque."
+    },
+    {
+     "q": "En 2026, un Gucci Horsebit se trouve chez les revendeurs relevés ici à…",
+     "options": [
+      "Environ 90 €",
+      "Entre 740 et 890 €",
+      "Plus de 2 000 €"
+     ],
+     "bonne": 1,
+     "ok": "739 € chez Farfetch et 890 € chez Mytheresa, relevés le 29/11/2026.",
+     "ko": "Non : entre 739 € chez Farfetch et 890 € chez Mytheresa, le 29/11/2026. Le site de Gucci bloquait la lecture."
+    }
+   ]
+  },
+  {
+   "titre": "Pampilles et petits nœuds",
+   "accroche": "Un acteur hongrois, un bottier du Massachusetts et un neveu de grand magasin ont inventé deux autres classiques.",
+   "chiffre": {
+    "v": "300 ans",
+    "t": "l'âge des deux usines belges que rachète Henri Bendel en 1956."
+   },
+   "paras": [
+    "Après la guerre, l'acteur Paul Lukas aurait demandé à des bottiers américains de copier des chaussures à pampilles vues en Europe. La demande arrive chez Alden, dont le président, Arthur Tarlow Sr., dessine un mocassin avec un gland de cuir en décor. Le tassel loafer sort en 1950, distribué par Lefcourt et Morris.",
+    "En 1957, Brooks Brothers commande à Alden sa propre version, avec une couture décorative à l'arrière. Elle est toujours vendue en exclusivité chez Brooks Brothers. Le tassel d'Alden en cordovan bordeaux se vend aujourd'hui 967 $ chez la boutique américaine Alden Shop* et 1 195 € chez un revendeur italien*, relevés le 30/11/2026.",
+    "En 1955, Henri Bendel, neveu du fondateur du grand magasin new-yorkais du même nom, ouvre Belgian Shoes à Manhattan : un mocassin très souple, souvent sans doublure, avec un petit nœud, cousu main à Izegem, en Belgique ; sans doublure, il convient bien à l'été. Un an plus tard, il rachète deux usines belges vieilles de 300 ans.",
+    "Le Belgian se reconnaît à son tablier d'une seule pièce posé sur l'empeigne. La Belgique fait Bendel chevalier en 1964 pour avoir relancé sa chaussure. Parmi ses clients célèbres : le styliste Isaac Mizrahi, et l'escroc Bernie Madoff.",
+    "Reste le plus simple de tous : le Venetian, un mocassin sans bride, sans pampille, sans rien. Son origine est mal connue : Wikipédia dit seulement que le terme vient de Grande-Bretagne, et les guides hésitent entre une commande royale pour une chaussure d'intérieur et une descendance du mocassin. Dans l'usage, le mot désigne n'importe quel mocassin sans ornement, dont le dessus est construit comme celui d'un mocassin."
+   ],
+   "liste": [
+    {
+     "titre": "Kiltie",
+     "texte": "une frange de cuir posée sur le dessus, liée à un oxford de golf et rare aujourd'hui."
+    },
+    {
+     "titre": "Butterfly",
+     "texte": "deux pièces de cuir superposées comme des ailes de papillon."
+    },
+    {
+     "titre": "Saddle",
+     "texte": "une selle de cuir rapportée, souvent d'une autre couleur."
+    }
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Son signe"
+    ],
+    "rows": [
+     [
+      "Penny",
+      "bride avec fente en losange"
+     ],
+     [
+      "Tassel",
+      "pampilles de cuir sur le dessus"
+     ],
+     [
+      "Belgian",
+      "petit nœud, très souple, souvent sans doublure"
+     ],
+     [
+      "Venetian",
+      "aucun décor, rien en travers"
+     ],
+     [
+      "Kiltie",
+      "frange de cuir sur le dessus"
+     ],
+     [
+      "Horsebit",
+      "barre de métal doré"
+     ]
+    ]
+   },
+   "note": "Wikipédia date le tassel d'Alden de 1957 seulement ; le Gentleman's Gazette distingue le lancement de 1950 et la version Brooks Brothers de 1957. Aucun lien entre le Venetian et Venise n'a été trouvé. * Revendeurs.",
+   "citation": "Un mocassin se reconnaît à ce qu'on pose sur son dessus : une fente, un gland, un nœud, un mors, ou rien.",
+   "photo": {
+    "src": "florsheim.jpg",
+    "cap": "Trois mocassins Florsheim en daim (gris, bleu nuit, brun foncé) : ni bride ni pampille, seulement la couture du bout, comme un Venetian. Photo : Sbn.wiki.edit, CC BY-SA 4.0"
+   },
+   "versus": [
+    {
+     "src": "tassel.jpg",
+     "cap": "Un tassel loafer Alden en cuir fauve, le modèle à pampilles lancé en 1950. Photo : Robert Sheie, CC BY 2.0"
+    },
+    {
+     "src": "kiltie.jpg",
+     "cap": "Un tassel loafer noir à bout brogue et frange kiltie : la frange découpée s'ajoute devant les pampilles. Photo : The County Clerk, CC BY-SA 2.0"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quel acteur est à l'origine du tassel loafer ?",
+     "options": [
+      "Paul Lukas",
+      "Paul Newman",
+      "Cary Grant"
+     ],
+     "bonne": 0,
+     "ok": "Il voulait des chaussures à pampilles vues en Europe.",
+     "ko": "Non : c'est Paul Lukas, qui voulait des pampilles vues en Europe."
+    },
+    {
+     "q": "Lequel de ces mocassins n'a ni bride, ni pampille, ni nœud ?",
+     "options": [
+      "Le Venetian",
+      "Le Belgian",
+      "Le tassel"
+     ],
+     "bonne": 0,
+     "ok": "Le Venetian est le mocassin sans décor.",
+     "ko": "Non : c'est le Venetian. Le Belgian porte un petit nœud, le tassel des pampilles."
+    },
+    {
+     "q": "Le petit nœud est la signature du Venetian.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le petit nœud est la signature du Belgian.",
+     "ko": "C'est faux : le petit nœud est celui du Belgian, lancé par Henri Bendel en 1955."
+    }
+   ]
+  },
+  {
+   "titre": "Conduire et naviguer",
+   "accroche": "Deux chaussures nées d'un problème précis : glisser sur une pédale, et glisser sur un pont de bateau.",
+   "chiffre": {
+    "v": "133",
+    "t": "picots de gomme sous un Gommino de Tod's, selon la marque."
+   },
+   "paras": [
+    "En 1963, à Milan, Gianni Mostile fonde Car Shoe : un mocassin souple pensé pour conduire, avec une semelle couverte de petits picots de gomme. Le ministère italien de l'Industrie lui accorde un brevet. Prada rachète la marque en 2001.",
+    "En 1979, Tod's sort le Gommino, avec ses picots de gomme : la marque en compte 133, et le soulier demande plus de cent étapes, selon la presse. Gianni Agnelli, le patron de Fiat, en aurait reçu une paire et l'aurait portée en public, ce qui aurait fait décoller les ventes. En 2014, Lapo Elkann, son petit-fils, accuse Tod's d'avoir copié Car Shoe.",
+    "En 1935, Paul Sperry glisse en naviguant sur le détroit de Long Island et tombe à l'eau. Il voit son cocker courir sans glisser sur une pente verglacée et taille dans le caoutchouc des rainures (siping) copiées sur les pattes du chien. Le premier Top-Sider a un dessus en toile et une semelle blanche, qui ne marque pas le pont. En 1939, la Navy obtient le droit de la fabriquer.",
+    "Sebago, née en 1946 dans le Maine, popularise les Docksides, citées dans The Official Preppy Handbook en 1980. Sperry a souvent changé de mains : en 2012, Wolverine et Blum Capital la rachètent avec d'autres marques du groupe Payless pour 1,23 Md$ au total, et en 2024 Wolverine la cède à Authentic Brands pour environ 130 M$. Sebago appartient à BasicNet depuis 2017.",
+    "Comment les distinguer ? Le mocassin de conduite a des picots de gomme qui peuvent remonter sur le talon, pour accrocher la pédale. La chaussure bateau a des rainures fines dans une semelle claire, pour ne pas glisser sur un pont mouillé ni le marquer. Le Top-Sider en cuir, celui qu'on connaît, vient d'un partenariat de Sperry avec Commonwealth Shoe and Leather."
+   ],
+   "tableau": {
+    "cols": [
+     "Famille",
+     "Sa semelle"
+    ],
+    "rows": [
+     [
+      "Conduite : Car Shoe, 1963",
+      "picots de gomme, brevet italien"
+     ],
+     [
+      "Conduite : Tod's, 1979",
+      "133 picots de gomme"
+     ],
+     [
+      "Bateau : Sperry, 1935",
+      "rainures dans le caoutchouc blanc"
+     ],
+     [
+      "Bateau : Sebago, 1946",
+      "les Docksides, citées en 1980"
+     ]
+    ]
+   },
+   "note": "Le chiffre de 133 picots et les plus de cent étapes viennent de la marque et de la presse ; les célébrités prêtées à Car Shoe (Agnelli, JFK) ne sont pas sourcées. Le prix de 1,23 Md$ de 2012 concerne tout le groupe racheté, pas Sperry seule : l'ancienne version de ce cours se trompait.",
+   "citation": "Deux classiques nés d'une glissade : sur une pédale, et sur un pont de bateau.",
+   "photo": {
+    "src": "conduite.jpg",
+    "cap": "Un mocassin de conduite en cuir grainé rouge, avec les picots de gomme qui font le tour de la semelle (le fichier l'attribue à Louis Vuitton). Photo : Robert Sheie, CC BY 2.0"
+   },
+   "versus": [
+    {
+     "src": "atelier.jpg",
+     "cap": "Un artisan de Tod's monte un mocassin à picots de gomme, type Gommino, en boutique. Photo : Shoichi Iwashita, CC BY 2.0"
+    },
+    {
+     "src": "bateau.jpg",
+     "cap": "Une chaussure bateau Sperry Top-Sider en cuir retourné, semelle blanche rainurée. Photo : Antontushnov, CC BY-SA 3.0"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Qui a inspiré la semelle de la chaussure bateau Sperry ?",
+     "options": [
+      "Un chat",
+      "Un cocker",
+      "Un cheval"
+     ],
+     "bonne": 1,
+     "ok": "Les coussinets de son chien, qui, lui, ne glissait pas.",
+     "ko": "Non : c'est le cocker de Paul Sperry, dont les pattes ne glissaient pas."
+    },
+    {
+     "q": "Quelle marque Gianni Mostile fonde-t-il en 1963 ?",
+     "options": [
+      "Tod's",
+      "Car Shoe",
+      "Sebago"
+     ],
+     "bonne": 1,
+     "ok": "À Milan, avec un brevet pour sa semelle à picots.",
+     "ko": "Non : c'est Car Shoe, rachetée par Prada en 2001."
+    },
+    {
+     "q": "Le Gommino de Tod's est le premier mocassin de conduite à picots.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : Car Shoe est fondée en 1963, le Gommino sort en 1979.",
+     "ko": "C'est faux : Car Shoe est fondée en 1963, seize ans avant le Gommino de Tod's."
+    }
+   ]
+  },
+  {
+   "titre": "Le 180, la fierté de Limoges",
+   "accroche": "Le mocassin le plus célèbre de France doit son nom à un chiffre : le nombre de gestes pour le faire.",
+   "chiffre": {
+    "v": "180",
+    "t": "opérations pour fabriquer le mocassin J.M. Weston, selon la maison : c'est l'origine de son nom."
+   },
+   "paras": [
+    "J.M. Weston naît en 1891 à Limoges, fondée par Édouard Blanchard. En 1933 apparaît un modèle appelé Mohican. En 1946, il est redessiné, plus rond, sans ornement : on l'appelle d'abord la Pantoufle, puis le 180.",
+    "Dans les années 1960, il devient la chaussure des minets, la bande de jeunes qui traîne au Drugstore des Champs-Élysées. L'image qui reste : des garçons qui garent leur Mini Cooper, pieds nus dans leurs Weston. Dans les années 1980, c'est l'uniforme des BCBG. Les existentialistes de Saint-Germain l'auraient aussi adopté, mais le Drugstore, lui, est bien aux Champs-Élysées.",
+    "On le surnomme aussi le Janson-de-Sailly, du nom d'un lycée chic du 16e arrondissement. Le 180 a 80 ans en 2026. Il est cousu Goodyear, fabriqué à Limoges en 150 à 200 étapes, et la maison le ressemelle dans son atelier.",
+    "Weston reste une petite maison : 46,7 M€ de chiffre d'affaires en 2025, 317 salariés, propriété de la famille Descours. En 2015, elle a vendu sa tannerie du Puy-en-Velay à Hermès. Elle fabrique entre 50 000 et 100 000 paires par an, selon les sources.",
+    "Le 180 n'est pas son seul mocassin. Le 29/11/2026, le site européen de la marque affichait le 180 Mohican en veau lisse noir à 820 €, le Moc' Weston Roland-Garros en nubuck à 695 €, le mocassin de conduite Drive-On à 550 €, le Toulouse souple en daim à 375 € et l'espadrille Uzès à 355 €."
+   ],
+   "tableau": {
+    "cols": [
+     "Date",
+     "Chez Weston"
+    ],
+    "rows": [
+     [
+      "1891",
+      "fondation à Limoges par Édouard Blanchard"
+     ],
+     [
+      "1933",
+      "le modèle Mohican apparaît"
+     ],
+     [
+      "1946",
+      "redessiné : la Pantoufle, puis le 180"
+     ],
+     [
+      "Années 1960",
+      "la chaussure des minets"
+     ],
+     [
+      "2015",
+      "tannerie du Puy-en-Velay vendue à Hermès"
+     ],
+     [
+      "2026",
+      "le 180 a 80 ans"
+     ]
+    ]
+   },
+   "note": "Le surnom Janson-de-Sailly est confirmé ; la scène des lycéens de Janson en Weston n'est pas documentée par une source solide. Les prix sont ceux du site européen de la marque le 29/11/2026, jour de Black Friday.",
+   "citation": "Le 180 doit son nom à un chiffre : 180 gestes, selon la maison.",
+   "photo": {
+    "src": "weston.jpg",
+    "cap": "Une vitrine J.M. Weston, à Hong Kong. Photo : Hboalamc, CC BY-SA 3.0"
+   },
+   "quiz": [
+    {
+     "q": "Pourquoi le mocassin Weston s'appelle-t-il « 180 » ?",
+     "options": [
+      "Son prix d'origine",
+      "180 opérations de fabrication",
+      "180 paires par jour"
+     ],
+     "bonne": 1,
+     "ok": "Selon la maison, 180 opérations de fabrication.",
+     "ko": "Non : selon la maison, c'est le nombre d'opérations pour le fabriquer."
+    },
+    {
+     "q": "Le 180 Mohican noir neuf, sur le site européen de Weston le 29/11/2026, coûte environ…",
+     "options": [
+      "410 €",
+      "820 €",
+      "1 640 €"
+     ],
+     "bonne": 1,
+     "ok": "820 € en veau lisse noir.",
+     "ko": "Non : 820 € le 29/11/2026."
+    },
+    {
+     "q": "Quel mot n'a rien à voir avec Weston ?",
+     "options": [
+      "Mohican",
+      "Pantoufle",
+      "Horsebit"
+     ],
+     "bonne": 2,
+     "ok": "Le Horsebit est le mors de Gucci. Mohican et Pantoufle sont d'anciens noms du 180.",
+     "ko": "Non : le Horsebit est le mors de Gucci. Mohican et Pantoufle sont d'anciens noms du 180."
+    },
+    {
+     "q": "Weston a vendu sa tannerie du Puy-en-Velay à Hermès.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : c'était en 2015.",
+     "ko": "C'est vrai : en 2015, Weston a vendu sa tannerie à Hermès."
+    }
+   ]
+  },
+  {
+   "titre": "Les montages",
+   "accroche": "Deux mocassins qui se ressemblent en photo peuvent avoir dix ans d'écart de durée de vie. Tout se joue sous le pied.",
+   "chiffre": {
+    "v": "150 à 220 €",
+    "t": "le prix relevé le 6/11/2026 d'un ressemelage cuir cousu chez un cordonnier français."
+   },
+   "paras": [
+    "Dans un vrai mocassin, le cuir passe sous le pied et remonte sur les côtés ; une pièce plate, le plateau, est cousue dessus. On ajoute ensuite une semelle de marche. C'est cette couture sur le dessus que tu dois voir.",
+    "Le montage Blake coud la semelle directement à travers la première, à l'intérieur de la chaussure : c'est fin et souple, parfait pour l'été. Le Goodyear coud la semelle sur une bande séparée, la trépointe : c'est plus lourd, souvent avec une couche de liège pour le confort, et plus facile à ressemeler. Les guides résument : un Blake non doublé pour l'été, un Goodyear doublé cuir pour plusieurs saisons.",
+    "Le collé n'a aucune couture au bord : la jonction entre la tige et la semelle est lisse, sans trace de fil, alors qu'un Goodyear montre sa couture tout autour du bord. Selon un guide de revendeur, une paire collée se ressemelle une à deux fois au maximum, avec une perte de qualité, et une semelle injectée ne se ressemelle jamais.",
+    "Voici des prix de ressemelage relevés le 6/11/2026 sur un blog de revendeur : 26 à 130 € pour du gomme collé, 120 à 150 € pour du gomme cousu, 150 à 220 € pour du cuir cousu. En 2019, un cordonnier donnait environ 70 € pour une demi-semelle avec talon sur du Blake, et 130 € pour un ressemelage complet. Les cordonniers fixent leurs prix librement : demande un devis avant d'acheter.",
+    "Un coup de pouce existe en France : le bonus réparation retire de la facture 25 € pour un ressemelage cuir et 18 € pour un ressemelage gomme, chez un réparateur labellisé. Ces montants viennent du barème de Refashion, repris par la presse et par le blog précédent. Le dispositif date de novembre 2023 et a été prolongé en 2025 : vérifie que les montants n'ont pas changé."
+   ],
+   "tableau": {
+    "cols": [
+     "Montage",
+     "Ce que ça change"
+    ],
+    "rows": [
+     [
+      "Collé",
+      "le moins cher, ne se ressemelle pas vraiment"
+     ],
+     [
+      "Blake",
+      "fin et souple, ressemelable avec la bonne machine"
+     ],
+     [
+      "Goodyear",
+      "plus lourd, plus étanche, se ressemelle plusieurs fois"
+     ],
+     [
+      "Vrai mocassin",
+      "le cuir enveloppe le pied, couture visible sur le dessus"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Cuir rectifié",
+     "texte": "un cuir poncé puis recouvert d'une couche qui cache ses défauts : les guides le jugent moins noble, certains disent qu'il craque plus vite."
+    },
+    {
+     "titre": "Semelle collée",
+     "texte": "elle ne se ressemelle presque pas : quand elle est usée, la chaussure est souvent finie."
+    },
+    {
+     "titre": "Faux cousu main",
+     "texte": "une couture décorative posée sur une semelle collée, pour faire illusion."
+    },
+    {
+     "titre": "Ornement collé",
+     "texte": "une bride ou une pampille collées au lieu d'être cousues risquent de se décoller."
+    }
+   ],
+   "note": "Les chiffres de ressemelage viennent d'un blog de revendeur et d'un cordonnier de 2019, pas d'un barème officiel. Un Blake ne se ressemelle qu'avec la machine adaptée : demande au cordonnier avant d'acheter.",
+   "citation": "Une couture visible autour de la semelle, c'est le signe d'une chaussure qu'on peut ressemeler.",
+   "versus": [
+    {
+     "src": "goodyear.jpg",
+     "cap": "Une botte à bout mocassin cousue Goodyear : la trépointe et sa couture font tout le tour, entre la tige et la semelle gomme claire. Photo : Best For My Feet, CC BY-SA 4.0"
+    },
+    {
+     "src": "goodyear-coupe.jpg",
+     "cap": "Une coupe de chaussure cousue Goodyear, dessinée dans un manuel de la marine américaine : la tige, la trépointe et les couches de la semelle (le remplissage est exagéré). Dessin : Mann et Folsom, domaine public"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quel montage se ressemelle le plus facilement ?",
+     "options": [
+      "Collé",
+      "Goodyear",
+      "Blake"
+     ],
+     "bonne": 1,
+     "ok": "La semelle est cousue sur une trépointe, qu'on peut découdre et recoudre.",
+     "ko": "Non : c'est le Goodyear. Le collé ne se ressemelle presque pas, le Blake demande une machine spéciale."
+    },
+    {
+     "q": "Tu retournes un mocassin et tu vois une semelle lisse, sans couture au bord. Que penses-tu ?",
+     "options": [
+      "Elle est probablement collée",
+      "Elle est cousue Goodyear",
+      "Elle est cousue main"
+     ],
+     "bonne": 0,
+     "ok": "Une jonction lisse, sans trace de fil, est la marque d'un collage.",
+     "ko": "Non : une jonction lisse, sans fil, signale une semelle collée. Le Goodyear se voit à sa couture autour du bord."
+    },
+    {
+     "q": "Un ressemelage cuir cousu, relevé le 6/11/2026 chez un cordonnier français, coûte environ…",
+     "options": [
+      "26 €",
+      "150 à 220 €",
+      "600 €"
+     ],
+     "bonne": 1,
+     "ok": "Entre 150 et 220 €, avant un éventuel bonus réparation de 25 €.",
+     "ko": "Non : 150 à 220 € pour du cuir cousu. Les 26 € sont pour du gomme collé."
+    }
+   ]
+  },
+  {
+   "titre": "Cuirs et semelles",
+   "accroche": "Le même modèle peut exister en veau lisse, en daim ou en cordovan, et le prix, lui, change de monde.",
+   "chiffre": {
+    "v": "6 mois",
+    "t": "pour tanner une coque de cordovan chez Horween, avec plus de cent opérations, selon le Gentleman's Gazette."
+   },
+   "paras": [
+    "Le 180 Mohican noir de Weston est en veau lisse, la peau d'un jeune bovin. Le catalogue de la même marque, lu le 29/11/2026, propose aussi du veau box, du veau velours et du nubuck, et un 180 « Chasse » en finition Russia noir à 2 690 €, épuisé. Le nom du cuir est un indice, pas une garantie de qualité.",
+    "Le daim, ou suede en anglais, est fait de l'envers de la peau, surtout d'agneau, mais aussi de chèvre, de veau ou de cerf. Il est plus doux et moins résistant qu'un cuir pleine fleur, et il boit les liquides : ne le lave pas à l'eau savonneuse. Son nom vient de gants de Suède, car il servait d'abord à fabriquer des gants.",
+    "Le cordovan est un cuir de cheval : on prend, sur la croupe, la fine couche qui se cache sous la peau, la coque (shell). Il faut environ six mois et plus de cent opérations pour la tanner, chez Horween à Chicago, qui fournit Alden depuis 1930. Elle ne se plisse pas, elle ondule. Un cheval donne deux coques, de quoi faire à peu près une paire.",
+    "Pleine fleur ou fleur corrigée ? Un cuir pleine fleur garde sa surface naturelle, avec ses pores et ses petits défauts. Un cuir à fleur corrigée a été poncé puis recouvert d'une couche qui lisse la surface. Les guides se contredisent : certains disent qu'il craque plus vite, d'autres n'ont jamais vu de différence de solidité.",
+    "Dessous, deux familles : la semelle en cuir, plus habillée, et la semelle en gomme, qui accroche mieux. Dainite, une marque britannique de semelles à plots en caoutchouc, affirme que la sienne s'use deux à trois fois moins vite que le cuir. C'est un argument de vendeur, pas un test indépendant."
+   ],
+   "tableau": {
+    "cols": [
+     "Matière",
+     "À retenir"
+    ],
+    "rows": [
+     [
+      "Veau lisse",
+      "le cuir du 180 Mohican noir"
+     ],
+     [
+      "Daim (suede)",
+      "l'envers de la peau, doux, boit l'eau"
+     ],
+     [
+      "Cordovan",
+      "cheval, ondule au lieu de se plisser"
+     ],
+     [
+      "Pleine fleur",
+      "surface naturelle, pores visibles"
+     ],
+     [
+      "Fleur corrigée",
+      "poncée puis recouverte"
+     ],
+     [
+      "Gomme",
+      "accroche mieux ; Dainite = plots de caoutchouc"
+     ]
+    ]
+   },
+   "note": "Les guides se contredisent sur la solidité de la fleur corrigée. Les sources divergent aussi sur le cordovan : une paire par cheval ou une paire et demie. La date de la semelle à plots Dainite varie : 1910 selon deux fabricants, 1894 selon un troisième, ce qui correspond à l'année de fondation de l'entreprise.",
+   "citation": "Un cuir se juge à sa surface : des pores irréguliers, pas un vernis trop parfait.",
+   "quiz": [
+    {
+     "q": "Le cordovan est un cuir de…",
+     "options": [
+      "Vache",
+      "Cheval",
+      "Chèvre"
+     ],
+     "bonne": 1,
+     "ok": "De cheval : on prend la coque, sous la peau de la croupe.",
+     "ko": "Non : le cordovan est un cuir de cheval, pris sur la croupe."
+    },
+    {
+     "q": "Le cordovan se plisse comme un veau lisse.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : il ne se plisse pas, il ondule.",
+     "ko": "C'est faux : le cordovan ne se plisse pas, il ondule."
+    },
+    {
+     "q": "Lequel de ces mots ne désigne pas un cuir ?",
+     "options": [
+      "Daim",
+      "Cordovan",
+      "Trépointe"
+     ],
+     "bonne": 2,
+     "ok": "La trépointe est la bande de cuir où se coud la semelle.",
+     "ko": "Non : la trépointe est la bande où se coud la semelle. Daim et cordovan sont bien des cuirs."
+    },
+    {
+     "q": "Combien de temps faut-il pour tanner une coque de cordovan chez Horween ?",
+     "options": [
+      "Une semaine",
+      "Environ six mois",
+      "Un an et demi"
+     ],
+     "bonne": 1,
+     "ok": "Environ six mois et plus de cent opérations.",
+     "ko": "Non : environ six mois, avec plus de cent opérations."
+    }
+   ]
+  },
+  {
+   "titre": "Les vieilles maisons",
+   "accroche": "La plupart des grands noms du mocassin ont plus de cent ans, et beaucoup appartiennent à quelqu'un d'autre.",
+   "chiffre": {
+    "v": "122 ans",
+    "t": "de fabrication américaine chez G.H. Bass avant la fermeture de son usine du Maine en 1998."
+   },
+   "paras": [
+    "Bass a fabriqué aux États-Unis pendant 122 ans avant de fermer son usine du Maine en 1998. Alden, elle, emploie une centaine d'ouvriers dans le Massachusetts ; son ancien directeur financier y a détourné plus de 30 M$. Sa botte 405 est surnommée l'Indy boot, d'après Harrison Ford.",
+    "Allen Edmonds a chaussé Reagan, Bush père, Clinton et Bush fils le jour de leur investiture. Paraboot fait près de 50 % de ses ventes à l'export. Heschung a fourni les chaussures de l'équipe de France de ski aux Jeux de Grenoble, puis a été placé en redressement judiciaire en 2023 avant d'être repris.",
+    "Le Lopez de John Lobb porte le nom d'un client, le baron Arturo López Willshaw ; sa couture passe dans le dos de la chaussure. La maison a fêté les 75 ans du Lopez en 2025, mais la date de naissance du modèle varie : 1945 ou 1950 selon les sources. John Lobb compte près de 200 opérations par paire, et les sources parlent de plusieurs semaines à quatre semaines de fabrication.",
+    "Church's, à Northampton, appartient à Prada depuis 1999, pour environ 170 M$. Allen Edmonds est passée chez Caleres en 2016 pour 255 M$, et une partie de sa couture main se fait en République dominicaine depuis 2006. Quoddy, dans le Maine, a été relancée dans les années 1990 : jusqu'en 2009, la même famille a mené deux marques, Quoddy Trail et Yuketen.",
+    "Un nom centenaire ne dit pas qui possède la marque. Bass est à G-III depuis 2013, Sebago à BasicNet depuis 2017, Sperry à Authentic Brands depuis 2024. Car Shoe et Church's sont à Prada, Gucci à Kering, et Tod's à la famille Della Valle, au fonds L Catterton et à LVMH."
+   ],
+   "tableau": {
+    "cols": [
+     "Maison",
+     "Depuis",
+     "À retenir"
+    ],
+    "rows": [
+     [
+      "G.H. Bass",
+      "1876, Maine",
+      "les Weejuns ; usine américaine fermée en 1998"
+     ],
+     [
+      "Church's",
+      "1873, Northampton",
+      "à Prada depuis 1999"
+     ],
+     [
+      "Alden",
+      "1884, Massachusetts",
+      "le tassel, le cordovan Horween"
+     ],
+     [
+      "Allen Edmonds",
+      "1922, Wisconsin",
+      "4 présidents américains l'ont portée"
+     ],
+     [
+      "Paraboot",
+      "1908, Isère",
+      "200 000 paires par an"
+     ],
+     [
+      "Heschung",
+      "1934, Alsace",
+      "a chaussé l'équipe de France de ski"
+     ],
+     [
+      "John Lobb",
+      "Londres et Paris",
+      "le Lopez, mocassin de luxe"
+     ],
+     [
+      "Regal",
+      "1902, Japon",
+      "le pied du boom Ivy japonais"
+     ]
+    ]
+   },
+   "note": "Les montants de rachat (Church's, Allen Edmonds) et les 200 000 paires de Paraboot viennent de Wikipédia et de la presse. La date du Lopez (1945 ou 1950) change selon les articles.",
+   "citation": "Le nom reste ; le propriétaire, lui, change.",
+   "quiz": [
+    {
+     "q": "Quel groupe a racheté Church's en 1999 ?",
+     "options": [
+      "Kering",
+      "Prada",
+      "LVMH"
+     ],
+     "bonne": 1,
+     "ok": "Prada, qui possède aussi Car Shoe.",
+     "ko": "Non : c'est Prada, qui a aussi Car Shoe."
+    },
+    {
+     "q": "G.H. Bass fabrique encore ses chaussures dans le Maine.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : son usine américaine a fermé en 1998, après 122 ans.",
+     "ko": "C'est faux : Bass a fermé son usine du Maine en 1998."
+    },
+    {
+     "q": "Quelle marque n'est PAS à Prada ?",
+     "options": [
+      "Church's",
+      "Car Shoe",
+      "Sebago"
+     ],
+     "bonne": 2,
+     "ok": "Sebago est à BasicNet, de Turin, depuis 2017.",
+     "ko": "Non : c'est Sebago, qui appartient à BasicNet. Church's et Car Shoe sont à Prada."
+    }
+   ]
+  },
+  {
+   "titre": "Vague et marché",
+   "accroche": "Le mocassin le plus désiré de 2025 n'est ni un Gucci ni un Weston. Et la mode ne veut pas dire que ses marques vont bien.",
+   "chiffre": {
+    "v": "35 Md$",
+    "t": "environ, la taille du marché mondial des loafers en 2025 selon Grand View Research, homme et femme confondus."
+   },
+   "paras": [
+    "Le luxe discret a ses mocassins. Le Summer Walk de Loro Piana, lancé en 2005, surnommé le loafer du milliardaire, est resté confidentiel jusqu'à une forte poussée en 2019. Le Eel de The Row et Le Loafer de Saint Laurent, avec son dos froncé, suivent la même idée : pas de logo, une forme très souple.",
+    "Au troisième trimestre 2025, Saint Laurent prend la tête du Lyst Index, le classement des marques les plus recherchées, tiré par Le Loafer, dont les recherches bondissent de 66 %. The Row Eel est le quatrième produit le plus chaud. Un an plus tard, au troisième trimestre 2026, aucun mocassin ne figure dans le top 10 des produits : Prada est numéro un, Saint Laurent cinquième, et les ballerines Chanel neuvièmes.",
+    "À l'autre bout, le chunky loafer, à grosse semelle crantée : le Dr. Martens Adrian existe depuis 1980 selon la marque, et Prada est le nom le plus cité de la relance, avec son Monolith à semelle en caoutchouc expansé. Entre les deux, des marques en vente directe vendent du cousu sans passer par les grands magasins : Meermin à Majorque, Morjas en Espagne, Septième Largeur, fondée en 2009 et fabriquée en Espagne, Bexley ou Jules et Jenn en France.",
+    "Combien pèse ce marché ? Les cabinets ne sont pas d'accord : 33,6 Md$ en 2024 pour l'un, 35,8 Md$ en 2025 pour un autre, qui prévoit 49 Md$ en 2033. Retiens l'ordre de grandeur et une croissance lente, de 2 à 4 % par an.",
+    "Le vrai signal est ailleurs. Les ventes de chaussures habillées ont progressé à deux chiffres en 2022 aux États-Unis, et le grand magasin anglais John Lewis a vu ses recherches de mocassins homme doubler en un mois en 2024. Pourtant, Gucci a perdu 23 % de chiffre d'affaires entre 2023 et 2024, Tod's a reculé d'environ 8 % en 2025, et Weston n'a pris que 1,3 %."
+   ],
+   "tableau": {
+    "cols": [
+     "Indicateur",
+     "Ce que dit la source"
+    ],
+    "rows": [
+     [
+      "Lyst, T3 2025",
+      "Saint Laurent 1er, Le Loafer plus 66 %"
+     ],
+     [
+      "Lyst, T3 2026",
+      "aucun mocassin dans le top 10 des produits"
+     ],
+     [
+      "Marché mondial",
+      "33,6 à 35,8 Md$ selon les cabinets"
+     ],
+     [
+      "Gucci, 2023 à 2024",
+      "moins 23 % de chiffre d'affaires"
+     ],
+     [
+      "Weston, 2025",
+      "plus 1,3 %"
+     ],
+     [
+      "Tod's, 2025",
+      "environ moins 8 %"
+     ]
+    ]
+   },
+   "note": "Le Lyst Index mélange les données de la plateforme Lyst et des signaux de recherche : c'est un thermomètre, pas un chiffre de ventes. Pour 2026, seul le top 10 a été lu : un mocassin classé plus bas n'est pas exclu. Le recul de Tod's en 2025 vient de la presse, pas du communiqué officiel. La date de lancement du Monolith de Prada varie selon les sources.",
+   "citation": "La mode du mocassin profite à la catégorie, pas forcément aux marques qui l'ont inventée.",
+   "photo": {
+    "src": "chunky.jpg",
+    "cap": "Des chunky loafers bruns, à semelle épaisse, portés avec des chaussettes noires montantes. Photo : Allervous, CC BY-SA 4.0"
+   },
+   "quiz": [
+    {
+     "q": "Quel mocassin a porté Saint Laurent en tête du Lyst Index fin 2025 ?",
+     "options": [
+      "Le Loafer",
+      "Le Horsebit",
+      "Le Gommino"
+     ],
+     "bonne": 0,
+     "ok": "Ses recherches ont bondi de 66 %.",
+     "ko": "Non : c'est Le Loafer, avec son dos froncé."
+    },
+    {
+     "q": "La mode du mocassin a-t-elle fait grimper les ventes de Gucci ?",
+     "options": [
+      "Oui, de 20 %",
+      "Non, elles ont baissé de 23 % entre 2023 et 2024",
+      "Elles sont restées stables"
+     ],
+     "bonne": 1,
+     "ok": "La catégorie monte, mais pas forcément les marques historiques.",
+     "ko": "Non : Gucci a perdu 23 % entre 2023 et 2024."
+    },
+    {
+     "q": "Au troisième trimestre 2026, un mocassin figure dans le top 10 des produits du Lyst Index.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : aucun mocassin dans ce top 10, les ballerines Chanel sont neuvièmes.",
+     "ko": "C'est faux : le top 10 du T3 2026 ne contient aucun mocassin."
+    }
+   ]
+  },
+  {
+   "titre": "Et au Japon ?",
+   "accroche": "Le Japon aime le mocassin depuis soixante ans. Il ne te le vend pas moins cher pour autant, et la détaxe a changé.",
+   "chiffre": {
+    "v": "5 000 ¥",
+    "t": "d'achat minimum, hors taxes, dans le même magasin le même jour, pour être remboursé de la taxe à la douane depuis le 1er novembre 2026."
+   },
+   "paras": [
+    "Depuis le 1er novembre 2026, le Japon ne détaxe plus à la caisse : tu paies le prix taxes comprises, puis tu demandes le remboursement à la douane avant de repartir. Il faut au moins 5 000 ¥ hors taxes dans le même magasin le même jour, et passer par un terminal de douane ou par Visit Japan Web dans les 90 jours. Si un seul article d'un même ticket manque, tout le ticket perd son remboursement.",
+    "Le Weston 180 coûte 165 000 ¥ au Japon, soit environ 944 € taxes comprises et 858 € une fois les 10 % remboursés : plus cher qu'à Paris. Le Lopez de John Lobb, à 283 800 ¥, revient à environ 1 476 € détaxé, dans la fourchette des revendeurs européens. Pour un mocassin européen, pas d'affaire au Japon.",
+    "Côté japonais, c'est un autre étage. Un mocassin Regal en cuir de vachette, fabriqué au Japon, affichait 29 700 ¥ taxes comprises sur une boutique en ligne le 30/11/2026, soit environ 170 €, avec la mention « semelle remplaçable ». Son penny loafer 12GL est à 29 920 ¥ en marron sur la boutique Rakuten de la marque, sans que la page dise si la taxe est incluse. La construction n'est indiquée sur aucune des deux pages : rien ne prouve un Goodyear.",
+    "L'histoire, elle, vaut le détour. En 1965 paraît Take Ivy, un livre de photos des campus de l'Ivy League, signé par quatre passionnés japonais : Teruyoshi Hayashida, Shosuke Ishizu, Toshiyuki Kurosu et Hajime Hasegawa. Son titre vient du morceau Take Five de Dave Brubeck. Réédité en 2010, il se serait vendu à plus de 50 000 exemplaires.",
+    "En 1964, juste avant les Jeux de Tokyo, des jeunes en chemise madras et penny loafers traînent rue Miyuki, à Ginza, habillés par la marque VAN Jacket : on les appelle la Miyuki-zoku. La police organise une rafle : une source parle de 200 jeunes emmenés le 19 septembre. La marque japonaise Regal, sous licence américaine depuis 1961, en profite, et on voit encore des penny loafers bordeaux aux pieds de nombreuses lycéennes japonaises, avec l'uniforme."
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Japon détaxé",
+     "France"
+    ],
+    "rows": [
+     [
+      "Weston 180",
+      "≈ 858 €",
+      "820 €"
+     ],
+     [
+      "John Lobb Lopez",
+      "≈ 1 476 €",
+      "1 335 à 1 510 €*"
+     ],
+     [
+      "Regal, cuir, 29 700 ¥",
+      "≈ 154 €",
+      "non relevé"
+     ]
+    ]
+   },
+   "note": "Conversion au cours BCE du 27/11/2026 (1 € = 174,81 ¥), prix japonais lus le 29 et le 30/11/2026. Les pages officielles ne disent pas comment le remboursement est versé : demande au magasin, et vérifie la règle avant de partir. Les chiffres de la rafle de Ginza varient selon les récits, et Wikipédia donne les photos de Take Ivy comme prises de 1959 à 1965, sans source citée pour les 50 000 exemplaires.",
+   "citation": "Depuis le 1er novembre 2026, la taxe se rembourse à la douane, pas à la caisse.",
+   "versus": [
+    {
+     "src": "japon.jpg",
+     "cap": "Des lycéennes japonaises en penny loafers bordeaux et chaussettes blanches. Photo : Nesnad, CC BY 4.0"
+    },
+    {
+     "src": "loose-socks.jpg",
+     "cap": "Des penny loafers brun foncé d'uniforme avec des loose socks, ces grosses chaussettes blanches froissées sur la cheville. Photo : Nesnad, CC BY 4.0"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Le Weston 180 est-il moins cher au Japon, détaxe comprise ?",
+     "options": [
+      "Oui, nettement",
+      "Non, il revient plus cher qu'à Paris",
+      "C'est le même prix au centime"
+     ],
+     "bonne": 1,
+     "ok": "Environ 858 € détaxé, contre 820 € à Paris.",
+     "ko": "Non : environ 858 € détaxé, contre 820 € à Paris."
+    },
+    {
+     "q": "Quel livre japonais de 1965 a photographié le style des campus américains ?",
+     "options": [
+      "Take Ivy",
+      "Take Five",
+      "Ivy Japan"
+     ],
+     "bonne": 0,
+     "ok": "Son titre vient du morceau Take Five de Dave Brubeck.",
+     "ko": "Non : c'est Take Ivy. Take Five est le morceau de Brubeck qui a inspiré le titre."
+    },
+    {
+     "q": "Depuis le 1er novembre 2026, le magasin japonais retire la taxe à la caisse pour les touristes.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : tu paies taxes comprises, puis tu te fais rembourser à la douane.",
+     "ko": "C'est faux : le prix est payé taxes comprises, le remboursement se demande à la douane avant de partir."
+    },
+    {
+     "q": "Un mocassin Regal en cuir, fabriqué au Japon, coûte environ…",
+     "options": [
+      "3 000 ¥",
+      "30 000 ¥",
+      "300 000 ¥"
+     ],
+     "bonne": 1,
+     "ok": "29 700 ¥ taxes comprises le 30/11/2026, soit environ 170 €.",
+     "ko": "Non : environ 30 000 ¥, soit 170 € taxes comprises."
+    }
+   ]
+  },
+  {
+   "titre": "Qui les porte, et comment",
+   "accroche": "Du moonwalk au pape : peu de chaussures ont changé de pieds aussi souvent.",
+   "chiffre": {
+    "v": "5 255 452",
+    "t": "le numéro du brevet américain de Michael Jackson, pour une chaussure qui ressemble à un loafer."
+   },
+   "paras": [
+    "Aux États-Unis, ce sont d'abord les étudiants de l'Ivy League dans les années 1950, puis James Dean, Steve McQueen, Paul Newman, Cary Grant, et John F. Kennedy en penny loafers sur un terrain de golf. Les traders des années 1970 portent du Gucci, les yuppies des années 1980 des pennies. Audrey Hepburn en porte dans Drôle de frimousse, en 1957 ; Miles Davis, David Hockney et Elton John, en Prada bicolore, sont aussi cités.",
+    "Michael Jackson a fait une bonne partie de ses moonwalks en penny loafers et chaussettes blanches. Son penchage en avant, lui, demandait une chaussure spéciale : le brevet américain 5 255 452, délivré en 1993, décrit un talon à fente qui s'accroche à un plot sorti du plancher de la scène. De loin, elle ressemble à un loafer, mais elle est sanglée à la cheville.",
+    "Le duc de Windsor les portait bicolores, brun et blanc, avec ses costumes. Le pape Benoît XVI en avait des rouges. À Paris, ce sont les minets des années 1960 puis les BCBG des années 1980, en Weston. Aujourd'hui, l'acteur Paul Mescal fait une campagne Gucci.",
+    "Pour le pantalon, les guides classiques font ce tri. Le penny va avec un chino, du velours côtelé, de la flanelle, du lin l'été ; le tassel noir ou bordeaux monte d'un cran, avec un blazer marine et une flanelle grise. Le Gucci ne va ni avec un smoking ni avec un costume trois pièces, jugé trop décontracté.",
+    "Côté chaussettes, deux écoles. Le Gentleman's Gazette conseille d'en porter avec du cuir, invisibles si tu veux la cheville nue. L'autre école les montre franchement : blanches, noires et hautes, ou grosses et froissées comme sur les lycéennes japonaises. Aujourd'hui, le mocassin se porte aussi avec un jean ourlé à la cheville."
+   ],
+   "tableau": {
+    "cols": [
+     "Qui",
+     "Comment"
+    ],
+    "rows": [
+     [
+      "Étudiants Ivy League, années 1950",
+      "Weejuns, penny loafers"
+     ],
+     [
+      "Traders, années 1970",
+      "Gucci"
+     ],
+     [
+      "Minets puis BCBG à Paris",
+      "Weston 180"
+     ],
+     [
+      "Michael Jackson",
+      "penny loafers, chaussettes blanches"
+     ],
+     [
+      "Duc de Windsor",
+      "brun et blanc, avec ses costumes"
+     ],
+     [
+      "Benoît XVI",
+      "des mocassins rouges"
+     ]
+    ]
+   },
+   "note": "A$AP Rocky, Jacob Elordi et Harry Styles sont souvent cités, sans source solide trouvée. Les conseils de pantalon et de chaussettes viennent de guides de style, pas de mesures : ce sont des usages, pas des règles.",
+   "citation": "Aujourd'hui, la chaussette ne se cache plus : elle se montre.",
+   "versus": [
+    {
+     "src": "socquettes.jpg",
+     "cap": "Des penny loafers noirs portés avec des chaussettes blanches. Photo : Goodreg3, CC0"
+    },
+    {
+     "src": "jean.jpg",
+     "cap": "Des penny loafers bruns avec chaussettes blanches et jean ourlé, cheville dégagée. Photo : Dave Is Killa, CC BY-SA 4.0"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Qui a fait une bonne partie de ses moonwalks en penny loafers ?",
+     "options": [
+      "Michael Jackson",
+      "Elvis Presley",
+      "Prince"
+     ],
+     "bonne": 0,
+     "ok": "Avec des chaussettes blanches, d'après le Hollywood Reporter.",
+     "ko": "Non : c'est Michael Jackson, avec ses chaussettes blanches."
+    },
+    {
+     "q": "Le brevet 5 255 452 de Michael Jackson protège une chaussure à talon fendu.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : la fente du talon s'accroche à un plot qui sort du plancher de la scène.",
+     "ko": "C'est vrai : le talon est fendu pour s'accrocher à un plot de la scène."
+    },
+    {
+     "q": "Dans quelle décennie le Gucci devient-il presque l'uniforme de Wall Street ?",
+     "options": [
+      "Années 1950",
+      "Années 1970",
+      "Années 2010"
+     ],
+     "bonne": 1,
+     "ok": "Dans les années 1970, avec les traders.",
+     "ko": "Non : dans les années 1970. Les années 1950, c'est l'Ivy League en Weejuns."
+    }
+   ]
+  },
+  {
+   "titre": "Les prix, palier par palier",
+   "accroche": "De 40 € à 1 500 € : la grande marche n'est pas où tu crois.",
+   "chiffre": {
+    "v": "110 €",
+    "t": "le prix d'entrée relevé pour un mocassin cousu Goodyear, chez Meermin : la plus grosse marche de qualité."
+   },
+   "paras": [
+    "La plus grosse marche est en bas. Sous 100 €, aucune page relevée n'annonce un montage cousu. Dès 110 €, Meermin vend un mocassin cousu Goodyear, donc ressemelable, et Bexley du Blake à 169 €. Tu passes d'une chaussure qu'on ne répare pas à une chaussure qu'on répare.",
+    "Entre 250 et 500 €, les relevés montrent du cordovan (Meermin à 375 €), du daim technique (Heschung en hydrovelours) et une fabrication européenne, en Espagne ou en France. Entre 500 et 900 €, tu trouves l'artisanat français du Weston, avec ses 150 à 200 étapes, mais aussi des noms italiens comme Tod's et Gucci, relevés chez des revendeurs. Les prix de Weston et de Sebago viennent des fichiers publics de leurs boutiques en ligne, lus le 29/11/2026.",
+    "Au-delà de 900 €, les pages de Bottega Veneta (Ugo à 990 à 1 100 €, Romeo à 1 200 €) ne donnent aucune information de construction, alors que Weston détaille ses étapes pour 820 €. Impossible de dire ce que tu paies en plus : l'étiquette ne prouve rien.",
+    "Deux repères hors d'Europe. L'Alden 563 en cordovan bordeaux coûte 967 $ chez le revendeur Alden Shop* et 1 195 € chez un revendeur italien*, relevés le 30/11/2026. Un mocassin Regal en cuir fait environ 170 € taxes comprises au Japon, et la Weejun de Bass démarre autour de 100 $ aux États-Unis.",
+    "Le prix neuf ne dit pas tout, parce qu'une réparation s'ajoute : un ressemelage cuir cousu coûte 150 à 220 € chez un cordonnier français (relevé le 6/11/2026), moins 25 € de bonus réparation, qui est plafonné à 60 % du prix de la réparation. À toi de comparer ce coût au prix d'une paire neuve de ton palier."
+   ],
+   "tableau": {
+    "cols": [
+     "Palier",
+     "Exemples, prix relevés"
+    ],
+    "rows": [
+     [
+      "Moins de 100 €",
+      "Zara de 40 à 100 €, Clarks Cotrell 80 €"
+     ],
+     [
+      "100 à 250 €",
+      "Meermin dès 110 € en Goodyear, Jules et Jenn 140 €, Bexley Yale 169 €, Sebago Docksides 170 €"
+     ],
+     [
+      "250 à 500 €",
+      "Morjas 350 €, Meermin cordovan 375 €, Weston Toulouse 375 €, Heschung 420 à 450 €"
+     ],
+     [
+      "500 à 900 €",
+      "Tod's Gommino 590 à 650 €*, Gucci Horsebit 740 à 890 €*, Weston 180 820 €, Bottega Dawson 850 €"
+     ],
+     [
+      "Plus de 900 €",
+      "Bottega Ugo 990 à 1 100 €, Romeo 1 200 €, John Lobb Lopez 1 335 à 1 510 €*"
+     ],
+     [
+      "Hors Europe",
+      "Alden 563 cordovan 967 $*, Regal cuir environ 170 €, Bass Larson 97,98 $"
+     ]
+    ]
+   },
+   "note": "Prix relevés le 29/11/2026, jour du Black Friday, sauf Alden et ressemelage (30/11 et 6/11). Les sites de Gucci, Tod's, Loro Piana, Hermès, Prada et Church's bloquaient la lecture : les prix marqués d'une étoile viennent de revendeurs (Mytheresa, Farfetch, Breuninger, Mr Porter, Alden Shop, Cappelletto).",
+   "citation": "Dans nos relevés, la plus grosse marche se franchit à 110 €, pas à 1 000 €.",
+   "quiz": [
+    {
+     "q": "Dans ces relevés, à partir de quel prix trouves-tu un mocassin cousu Goodyear ?",
+     "options": [
+      "40 €",
+      "110 €",
+      "500 €"
+     ],
+     "bonne": 1,
+     "ok": "Chez Meermin, et c'est la plus grosse marche de qualité.",
+     "ko": "Non : dès 110 € chez Meermin. C'est la plus grosse marche de qualité."
+    },
+    {
+     "q": "Le Meermin penny loafer en cordovan relevé le 29/11/2026 coûte environ…",
+     "options": [
+      "75 €",
+      "375 €",
+      "1 500 €"
+     ],
+     "bonne": 1,
+     "ok": "375 €, en cordovan Heritage, cousu Goodyear.",
+     "ko": "Non : 375 € chez Meermin, en cordovan Heritage."
+    },
+    {
+     "q": "Quel est l'intrus parmi des mocassins entre 100 et 250 € ?",
+     "options": [
+      "Bexley Yale, 169 €",
+      "Sebago Docksides Portland, 170 €",
+      "Heschung Lilium, 416,50 €"
+     ],
+     "bonne": 2,
+     "ok": "Le Heschung Lilium est dans le palier 250 à 500 €.",
+     "ko": "Non : l'intrus est le Heschung Lilium à 416,50 €, dans le palier supérieur."
+    }
+   ]
+  },
+  {
+   "titre": "Occasion et Vinted",
+   "accroche": "Le même Weston 180 se trouve neuf à 820 € et d'occasion de 200 à 600 € : à toi de savoir si la paire est vraie.",
+   "chiffre": {
+    "v": "35 €",
+    "t": "la médiane des prix demandés pour « mocassins homme » sur Vinted le 30/10/2026, sur 149 annonces."
+   },
+   "paras": [
+    "Sur Vinted, les prix demandés pour « mocassins homme » avaient une médiane de 35 € le 30 octobre 2026, sur 149 annonces relevées par un blog de revendeur. Ce sont des prix demandés, pas des ventes conclues, et les médianes par marque reposent sur très peu d'annonces : deux pour Alden, trois pour Weston. Pour comparer, une paire Zara se vend 9 à 17,50 € d'occasion, contre 40 à 100 € neuve.",
+    "Pour un Weston 180 en veau box, le même blog donne une fourchette de 200 à 600 € selon le cuir, la taille et l'état, quand le neuf est à 820 €. La médiane Vinted de Weston, 215 €, ne repose que sur trois annonces. Ce n'est pas une cote : aucun de ces chiffres ne vient de ventes conclues.",
+    "Côté frais, le vendeur ne paie rien sur Vinted. L'acheteur paie des frais, généralement 5 % du prix plus 0,70 € (grille mise à jour le 5/10/2026). À partir de 100 € et pour les marques éligibles, chaussures comprises, un service de vérification coûte 10 € à l'acheteur, port du vendeur vers le centre inclus. Si l'article n'est pas authentique, il retourne chez le vendeur et l'acheteur est remboursé de tout.",
+    "Sur un Weston, la semelle porte une pointure anglaise suivie d'une lettre de largeur, comme 5D, 6E ou 7C. Une pointure européenne seule ou des pictogrammes gravés dans la semelle signalent une contrefaçon, selon un guide de revendeur. À l'intérieur, on cherche une empreinte « J.M. WESTON » nette, souvent dorée, une couture Goodyear régulière et une doublure cuir.",
+    "La taille est la première cause de litige, dit le même blog : un mocassin n'a pas de lacets pour compenser une demi-pointure. Si tu revends une paire, mesure la première à plat, du talon à la pointe, et photographie la semelle, l'empreinte à l'intérieur et la couture. Un vendeur qui n'envoie pas ces photos est un signal d'alerte."
+   ],
+   "tableau": {
+    "cols": [
+     "Marque, Vinted, 30/10/2026",
+     "Médiane demandée"
+    ],
+    "rows": [
+     [
+      "Alden (2 annonces)",
+      "275 €"
+     ],
+     [
+      "Crockett et Jones (3)",
+      "260 €"
+     ],
+     [
+      "Weston (3)",
+      "215 €"
+     ],
+     [
+      "Church's (3)",
+      "195 €"
+     ],
+     [
+      "Gucci (6)",
+      "157,50 €"
+     ],
+     [
+      "Sebago (7)",
+      "89 à 112,50 €"
+     ],
+     [
+      "Clarks (8)",
+      "38 à 40 €"
+     ],
+     [
+      "Zara (48)",
+      "9 à 17,50 €"
+     ]
+    ]
+   },
+   "note": "Ces chiffres viennent d'un blog de revendeur (Friptadium), de prix demandés et non de ventes, avec des échantillons de 2 à 48 annonces. Son guide Weston date du 9/08/2026 mais cite un chiffre d'octobre : vérifie les dates. Les frais Vinted sont lus sur sa grille officielle ; la liste des marques éligibles à la vérification n'est pas sur la page, regarde l'annonce.",
+   "citation": "Avant de payer : la semelle, l'empreinte à l'intérieur, la couture.",
+   "quiz": [
+    {
+     "q": "La médiane des prix demandés pour « mocassins homme » sur Vinted (30/10/2026) est d'environ…",
+     "options": [
+      "9 €",
+      "35 €",
+      "215 €"
+     ],
+     "bonne": 1,
+     "ok": "35 €, sur 149 annonces : des prix demandés, pas des ventes.",
+     "ko": "Non : environ 35 €. Les 9 € sont ceux des mocassins femme, les 215 € ceux de la médiane Weston."
+    },
+    {
+     "q": "Sur Vinted, le vendeur paie des frais de vente.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le vendeur ne paie rien, l'acheteur paie environ 5 % plus 0,70 €.",
+     "ko": "C'est faux : le vendeur ne paie pas de frais de vente, l'acheteur paie environ 5 % plus 0,70 €."
+    },
+    {
+     "q": "Lequel est un signe de contrefaçon sur un Weston ?",
+     "options": [
+      "Une pointure anglaise avec une lettre de largeur",
+      "Une pointure européenne seule sous la semelle",
+      "Une empreinte dorée nette à l'intérieur"
+     ],
+     "bonne": 1,
+     "ok": "Une pointure européenne seule, ou des pictogrammes gravés, signale une contrefaçon.",
+     "ko": "Non : la pointure anglaise avec lettre et l'empreinte nette sont normales. C'est la pointure européenne seule qui alerte."
+    },
+    {
+     "q": "Combien coûte la vérification d'article de Vinted pour l'acheteur ?",
+     "options": [
+      "10 €",
+      "0 €",
+      "50 €"
+     ],
+     "bonne": 0,
+     "ok": "10 € par article, port du vendeur vers le centre inclus.",
+     "ko": "Non : 10 € par article, payés par l'acheteur."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes, dix minutes, en boutique comme sur Vinted : de quoi savoir si la paire est vraie, à ta taille et à son prix.",
+   "chiffre": {
+    "v": "5 gestes",
+    "t": "du dessous au prix : la fiche à faire en boutique ou sur Vinted."
+   },
+   "paras": [
+    "Un mocassin doit tenir au talon dès le début. Plusieurs guides, souvent écrits par des marques de chaussures, conseillent environ une demi-pointure sous celle de tes chaussures à lacets, et acceptent un léger glissement du talon sur une paire neuve, qui s'estompe en quelques mises. Un des guides juge la paire trop grande si le talon se soulève de plus d'un quart de pouce, soit environ 0,6 cm, à chaque pas.",
+    "Le cuir se détend un peu, surtout en largeur, selon l'un d'eux : ne compte pas sur lui pour gagner une pointure. Une bonne paire demande environ 10 à 20 mises pour s'assouplir ; si le talon glisse encore après une douzaine, c'est trop grand.",
+    "Pour l'entretien, les embauchoirs, la rotation et le cirage, le cours <a href=\"https://damienrsl.github.io/cours-chaussures-classiques/\">Un soulier, ça se repose</a> dit tout. Ici, on s'arrête à l'achat.",
+    "Dernier réflexe, la forme : chaque marque dessine ses formes, et une même pointure ne tombe pas pareil d'une maison à l'autre. Garde en tête la marque, le modèle et la pointure de la paire qui te va, pour comparer avec la suivante.",
+    "Si tu achètes au Japon, ajoute la détaxe : au moins 5 000 ¥ hors taxes dans le même magasin le même jour, et garde la paire avec son ticket jusqu'à la douane. Si tu achètes sur Vinted, garde l'annonce et ses photos jusqu'à la réception : elles servent de preuve si la paire n'est pas celle annoncée."
+   ],
+   "etapes": [
+    {
+     "titre": "Le dessous",
+     "texte": "retourne la chaussure : une couture autour de la semelle (Goodyear ou Blake), ou une jonction lisse sans fil (collé). Sur un Weston, la pointure anglaise est suivie d'une lettre de largeur."
+    },
+    {
+     "titre": "Le dessus",
+     "texte": "cherche la couture en U du plateau, la bride cousue plutôt que collée, et des pores irréguliers : un cuir trop lisse peut être de la fleur corrigée."
+    },
+    {
+     "titre": "Le talon",
+     "texte": "enfile la paire et marche : le talon doit tenir, avec au plus un léger glissement qui s'estompera."
+    },
+    {
+     "titre": "L'intérieur",
+     "texte": "doublure en cuir sans déchirure au talon, première propre, contrefort qui ne s'affaisse pas ; sur Vinted, demande une photo de chaque."
+    },
+    {
+     "titre": "Le prix",
+     "texte": "compare au neuf du même modèle, ajoute 150 à 220 € si la semelle cuir est à refaire, et 5 % plus 0,70 € de frais Vinted si tu achètes là."
+    }
+   ],
+   "tableau": {
+    "cols": [
+     "Geste",
+     "Ce que tu vois"
+    ],
+    "rows": [
+     [
+      "Dessous",
+      "couture autour de la semelle, ou aucune"
+     ],
+     [
+      "Dessus",
+      "couture en U, bride cousue, pores"
+     ],
+     [
+      "Talon",
+      "il tient, léger glissement au début"
+     ],
+     [
+      "Intérieur",
+      "doublure cuir intacte, contrefort"
+     ],
+     [
+      "Prix",
+      "neuf, ressemelage, frais"
+     ]
+    ]
+   },
+   "note": "Les conseils de taille viennent de guides de marques et de blogs, pas de mesures : ils ne remplacent pas un essayage. Regarde aussi quel système de pointure est utilisé : les marques britanniques donnent des pointures UK, les américaines des US.",
+   "citation": "Un mocassin trop grand ne se rattrape pas : il doit serrer au début.",
+   "quiz": [
+    {
+     "q": "Ton mocassin neuf serre un peu mais tient bien au talon. Que fais-tu ?",
+     "options": [
+      "Je prends une pointure au-dessus",
+      "Je le garde : le cuir va se détendre",
+      "J'ajoute une semelle"
+     ],
+     "bonne": 1,
+     "ok": "Le cuir se détend ; un mocassin trop grand, lui, sortira du pied.",
+     "ko": "Non : le cuir va se détendre. Trop grand, il sortirait du pied à chaque pas."
+    },
+    {
+     "q": "Un mocassin neuf doit glisser franchement du talon : le cuir finira par s'adapter.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : un léger glissement est normal, un glissement franc veut dire trop grand.",
+     "ko": "C'est faux : un léger glissement s'estompe, un franc glissement signale une paire trop grande."
+    },
+    {
+     "q": "Quel geste vient en premier dans la fiche de ce chapitre ?",
+     "options": [
+      "Le prix",
+      "Le dessous",
+      "Le talon"
+     ],
+     "bonne": 1,
+     "ok": "Le dessous : la construction décide de la durée de vie.",
+     "ko": "Non : on commence par retourner la chaussure, le dessous."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Faits relevés le 29 et le 30/11/2026, chacun sourcé : <a href=\"https://github.com/damienrsl/cours-mocassins-2/blob/main/recherche.md\">les sources détaillées</a>. Principales sources : Wikipédia, Gentleman's Gazette, J.M. Weston, Tod's, Sperry, Lyst, ministère japonais du Territoire (MLIT) et japan-guide, Vinted (grille de frais et service de vérification), Friptadium (prix demandés et ressemelage), Google Patents, sites des marques et de revendeurs. <a href=\"https://damienrsl.github.io/cours-vetement/\">Tous les cours vêtement</a>.<br>Photos Wikimedia Commons, libres de droits :",
+ "credits": [
+  "Penny loafer cognac : Wikipedia-ce, CC0",
+  "Mocassins Fremont, cherokee, huron : Daderot, CC0",
+  "Chaussure d'Aurland : Bibliothèque nationale de Norvège, domaine public",
+  "Penny loafer et tassel Alden : Robert Sheie, CC BY 2.0",
+  "Mocassin de conduite : Robert Sheie, CC BY 2.0",
+  "Sperry Top-Sider : Antontushnov, CC BY-SA 3.0",
+  "Artisan Tod's : Shoichi Iwashita, CC BY 2.0",
+  "Tassel Tod's en daim : Peachyeung316, CC BY-SA 4.0",
+  "Mocassins Florsheim : Sbn.wiki.edit, CC BY-SA 4.0",
+  "Tassel kiltie : The County Clerk, CC BY-SA 2.0",
+  "Botte Goodyear : Best For My Feet, CC BY-SA 4.0",
+  "Coupe Goodyear : Mann et Folsom, domaine public",
+  "Vitrine J.M. Weston : Hboalamc, CC BY-SA 3.0",
+  "Lycéennes japonaises et loose socks : Nesnad, CC BY 4.0",
+  "Chaussettes blanches : Goodreg3, CC0",
+  "Jean ourlé : Dave Is Killa, CC BY-SA 4.0",
+  "Chunky loafers : Allervous, CC BY-SA 4.0"
+ ]
+}
