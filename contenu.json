@@ -159,10 +159,10 @@
      "q": "Quel est l'intrus sur un mocassin classique ?",
      "options": [
       "La bride",
-      "Les pampilles",
-      "Les œillets"
+      "Les œillets",
+      "Les pampilles"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "Les œillets servent à passer des lacets : un mocassin n'en a pas.",
      "ko": "Non : l'intrus, ce sont les œillets, faits pour les lacets. La bride et les pampilles sont des décors de mocassin."
     },
@@ -180,10 +180,10 @@
      "q": "À quoi sert le contrefort ?",
      "options": [
       "À fermer la chaussure",
-      "À tenir le talon",
-      "À décorer la bride"
+      "À décorer la bride",
+      "À tenir le talon"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "C'est un renfort de cuir à l'intérieur qui soutient le talon.",
      "ko": "Non : le contrefort est un renfort de cuir qui soutient le talon."
     }
@@ -241,11 +241,11 @@
     {
      "q": "Quel cordonnier a créé la chaussure d'Aurland ?",
      "options": [
-      "Nils Tveranger",
       "Paul Sperry",
-      "Henri Bendel"
+      "Henri Bendel",
+      "Nils Tveranger"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Un Norvégien formé en Amérique du Nord, rentré au pays vers 1894.",
      "ko": "Non : c'est Nils Tveranger, cordonnier d'Aurland formé en Amérique."
     },
@@ -262,11 +262,11 @@
     {
      "q": "Pourquoi des Anglo-Saxons ont-ils découvert la chaussure d'Aurland ?",
      "options": [
-      "Ils y construisaient des bateaux",
       "Ils venaient y pêcher le saumon",
-      "Ils y étudiaient la cordonnerie"
+      "Ils y étudiaient la cordonnerie",
+      "Ils y construisaient des bateaux"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Des pêcheurs britanniques et américains l'ont rapportée chez eux.",
      "ko": "Non : ils venaient pêcher le saumon, et l'ont rapportée dans leurs valises."
     }
@@ -342,11 +342,11 @@
     {
      "q": "Quel est l'intrus dans l'histoire des Weejuns ?",
      "options": [
-      "Palm Beach",
+      "Limoges",
       "Rogers Peet",
-      "Limoges"
+      "Palm Beach"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Limoges est la ville de Weston, pas des Weejuns.",
      "ko": "Non : Limoges est la ville de J.M. Weston. Palm Beach et Rogers Peet font partie de l'histoire des Weejuns."
     }
@@ -400,11 +400,11 @@
     {
      "q": "Pourquoi la légende du penny pour téléphoner est-elle douteuse ?",
      "options": [
-      "Les cabines Bell ne prenaient pas les pennies",
       "Les étudiants n'avaient pas de pièces",
-      "La fente est apparue en 1990"
+      "La fente est apparue en 1990",
+      "Les cabines Bell ne prenaient pas les pennies"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Les cabines prenaient des pièces de dix cents, et un appel coûtait plus de deux cents.",
      "ko": "Non : les cabines Bell n'acceptaient pas les pennies, elles prenaient des pièces de dix cents."
     },
@@ -421,9 +421,9 @@
     {
      "q": "Dans quelle décennie les étudiants américains prennent-ils l'habitude de glisser un penny dans la fente ?",
      "options": [
-      "Années 1930",
+      "Années 1980",
       "Années 1950",
-      "Années 1980"
+      "Années 1930"
      ],
      "bonne": 1,
      "ok": "Dans les années 1950 : le nom penny loafer s'impose vers le milieu de la décennie.",
@@ -479,20 +479,20 @@
     {
      "q": "Que représente la barre métallique du Horsebit ?",
      "options": [
-      "Un étrier",
       "Un mors de cheval",
-      "Une boucle de ceinture"
+      "Une boucle de ceinture",
+      "Un étrier"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Le mors, qu'on met dans la bouche du cheval.",
      "ko": "Non : c'est un mors de cheval, hommage à l'équitation."
     },
     {
      "q": "Combien de paires Gucci a-t-il vendues aux États-Unis en 1969 ?",
      "options": [
-      "8 400",
+      "840 000",
       "84 000",
-      "840 000"
+      "8 400"
      ],
      "bonne": 1,
      "ok": "Rien que dans ses boutiques américaines.",
@@ -511,9 +511,9 @@
     {
      "q": "En 2026, un Gucci Horsebit se trouve chez les revendeurs relevés ici à…",
      "options": [
-      "Environ 90 €",
+      "Plus de 2 000 €",
       "Entre 740 et 890 €",
-      "Plus de 2 000 €"
+      "Environ 90 €"
      ],
      "bonne": 1,
      "ok": "739 € chez Farfetch et 890 € chez Mytheresa, relevés le 29/11/2026.",
@@ -601,22 +601,22 @@
     {
      "q": "Quel acteur est à l'origine du tassel loafer ?",
      "options": [
-      "Paul Lukas",
+      "Cary Grant",
       "Paul Newman",
-      "Cary Grant"
+      "Paul Lukas"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Il voulait des chaussures à pampilles vues en Europe.",
      "ko": "Non : c'est Paul Lukas, qui voulait des pampilles vues en Europe."
     },
     {
      "q": "Lequel de ces mocassins n'a ni bride, ni pampille, ni nœud ?",
      "options": [
-      "Le Venetian",
       "Le Belgian",
+      "Le Venetian",
       "Le tassel"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le Venetian est le mocassin sans décor.",
      "ko": "Non : c'est le Venetian. Le Belgian porte un petit nœud, le tassel des pampilles."
     },
@@ -690,20 +690,20 @@
     {
      "q": "Qui a inspiré la semelle de la chaussure bateau Sperry ?",
      "options": [
+      "Un cheval",
       "Un chat",
-      "Un cocker",
-      "Un cheval"
+      "Un cocker"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Les coussinets de son chien, qui, lui, ne glissait pas.",
      "ko": "Non : c'est le cocker de Paul Sperry, dont les pattes ne glissaient pas."
     },
     {
      "q": "Quelle marque Gianni Mostile fonde-t-il en 1963 ?",
      "options": [
-      "Tod's",
+      "Sebago",
       "Car Shoe",
-      "Sebago"
+      "Tod's"
      ],
      "bonne": 1,
      "ok": "À Milan, avec un brevet pour sa semelle à picots.",
@@ -778,21 +778,21 @@
      "q": "Pourquoi le mocassin Weston s'appelle-t-il « 180 » ?",
      "options": [
       "Son prix d'origine",
-      "180 opérations de fabrication",
-      "180 paires par jour"
+      "180 paires par jour",
+      "180 opérations de fabrication"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Selon la maison, 180 opérations de fabrication.",
      "ko": "Non : selon la maison, c'est le nombre d'opérations pour le fabriquer."
     },
     {
      "q": "Le 180 Mohican noir neuf, sur le site européen de Weston le 29/11/2026, coûte environ…",
      "options": [
+      "1 640 €",
       "410 €",
-      "820 €",
-      "1 640 €"
+      "820 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "820 € en veau lisse noir.",
      "ko": "Non : 820 € le 29/11/2026."
     },
@@ -891,31 +891,31 @@
     {
      "q": "Quel montage se ressemelle le plus facilement ?",
      "options": [
-      "Collé",
       "Goodyear",
+      "Collé",
       "Blake"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La semelle est cousue sur une trépointe, qu'on peut découdre et recoudre.",
      "ko": "Non : c'est le Goodyear. Le collé ne se ressemelle presque pas, le Blake demande une machine spéciale."
     },
     {
      "q": "Tu retournes un mocassin et tu vois une semelle lisse, sans couture au bord. Que penses-tu ?",
      "options": [
-      "Elle est probablement collée",
+      "Elle est cousue main",
       "Elle est cousue Goodyear",
-      "Elle est cousue main"
+      "Elle est probablement collée"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Une jonction lisse, sans trace de fil, est la marque d'un collage.",
      "ko": "Non : une jonction lisse, sans fil, signale une semelle collée. Le Goodyear se voit à sa couture autour du bord."
     },
     {
      "q": "Un ressemelage cuir cousu, relevé le 6/11/2026 chez un cordonnier français, coûte environ…",
      "options": [
-      "26 €",
+      "600 €",
       "150 à 220 €",
-      "600 €"
+      "26 €"
      ],
      "bonne": 1,
      "ok": "Entre 150 et 220 €, avant un éventuel bonus réparation de 25 €.",
@@ -975,11 +975,11 @@
     {
      "q": "Le cordovan est un cuir de…",
      "options": [
+      "Chèvre",
       "Vache",
-      "Cheval",
-      "Chèvre"
+      "Cheval"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "De cheval : on prend la coque, sous la peau de la croupe.",
      "ko": "Non : le cordovan est un cuir de cheval, pris sur la croupe."
     },
@@ -997,21 +997,21 @@
      "q": "Lequel de ces mots ne désigne pas un cuir ?",
      "options": [
       "Daim",
-      "Cordovan",
-      "Trépointe"
+      "Trépointe",
+      "Cordovan"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "La trépointe est la bande de cuir où se coud la semelle.",
      "ko": "Non : la trépointe est la bande où se coud la semelle. Daim et cordovan sont bien des cuirs."
     },
     {
      "q": "Combien de temps faut-il pour tanner une coque de cordovan chez Horween ?",
      "options": [
+      "Un an et demi",
       "Une semaine",
-      "Environ six mois",
-      "Un an et demi"
+      "Environ six mois"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Environ six mois et plus de cent opérations.",
      "ko": "Non : environ six mois, avec plus de cent opérations."
     }
@@ -1086,11 +1086,11 @@
     {
      "q": "Quel groupe a racheté Church's en 1999 ?",
      "options": [
-      "Kering",
       "Prada",
+      "Kering",
       "LVMH"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Prada, qui possède aussi Car Shoe.",
      "ko": "Non : c'est Prada, qui a aussi Car Shoe."
     },
@@ -1107,8 +1107,8 @@
     {
      "q": "Quelle marque n'est PAS à Prada ?",
      "options": [
-      "Church's",
       "Car Shoe",
+      "Church's",
       "Sebago"
      ],
      "bonne": 2,
@@ -1173,11 +1173,11 @@
     {
      "q": "Quel mocassin a porté Saint Laurent en tête du Lyst Index fin 2025 ?",
      "options": [
+      "Le Gommino",
       "Le Loafer",
-      "Le Horsebit",
-      "Le Gommino"
+      "Le Horsebit"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Ses recherches ont bondi de 66 %.",
      "ko": "Non : c'est Le Loafer, avec son dos froncé."
     },
@@ -1258,22 +1258,22 @@
     {
      "q": "Le Weston 180 est-il moins cher au Japon, détaxe comprise ?",
      "options": [
-      "Oui, nettement",
       "Non, il revient plus cher qu'à Paris",
+      "Oui, nettement",
       "C'est le même prix au centime"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Environ 858 € détaxé, contre 820 € à Paris.",
      "ko": "Non : environ 858 € détaxé, contre 820 € à Paris."
     },
     {
      "q": "Quel livre japonais de 1965 a photographié le style des campus américains ?",
      "options": [
+      "Ivy Japan",
       "Take Ivy",
-      "Take Five",
-      "Ivy Japan"
+      "Take Five"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Son titre vient du morceau Take Five de Dave Brubeck.",
      "ko": "Non : c'est Take Ivy. Take Five est le morceau de Brubeck qui a inspiré le titre."
     },
@@ -1290,11 +1290,11 @@
     {
      "q": "Un mocassin Regal en cuir, fabriqué au Japon, coûte environ…",
      "options": [
-      "3 000 ¥",
       "30 000 ¥",
-      "300 000 ¥"
+      "300 000 ¥",
+      "3 000 ¥"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "29 700 ¥ taxes comprises le 30/11/2026, soit environ 170 €.",
      "ko": "Non : environ 30 000 ¥, soit 170 € taxes comprises."
     }
@@ -1363,8 +1363,8 @@
      "q": "Qui a fait une bonne partie de ses moonwalks en penny loafers ?",
      "options": [
       "Michael Jackson",
-      "Elvis Presley",
-      "Prince"
+      "Prince",
+      "Elvis Presley"
      ],
      "bonne": 0,
      "ok": "Avec des chaussettes blanches, d'après le Hollywood Reporter.",
@@ -1384,10 +1384,10 @@
      "q": "Dans quelle décennie le Gucci devient-il presque l'uniforme de Wall Street ?",
      "options": [
       "Années 1950",
-      "Années 1970",
-      "Années 2010"
+      "Années 2010",
+      "Années 1970"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Dans les années 1970, avec les traders.",
      "ko": "Non : dans les années 1970. Les années 1950, c'est l'Ivy League en Weejuns."
     }
@@ -1445,33 +1445,33 @@
     {
      "q": "Dans ces relevés, à partir de quel prix trouves-tu un mocassin cousu Goodyear ?",
      "options": [
+      "500 €",
       "40 €",
-      "110 €",
-      "500 €"
+      "110 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Chez Meermin, et c'est la plus grosse marche de qualité.",
      "ko": "Non : dès 110 € chez Meermin. C'est la plus grosse marche de qualité."
     },
     {
      "q": "Le Meermin penny loafer en cordovan relevé le 29/11/2026 coûte environ…",
      "options": [
+      "1 500 €",
       "75 €",
-      "375 €",
-      "1 500 €"
+      "375 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "375 €, en cordovan Heritage, cousu Goodyear.",
      "ko": "Non : 375 € chez Meermin, en cordovan Heritage."
     },
     {
      "q": "Quel est l'intrus parmi des mocassins entre 100 et 250 € ?",
      "options": [
-      "Bexley Yale, 169 €",
+      "Heschung Lilium, 416,50 €",
       "Sebago Docksides Portland, 170 €",
-      "Heschung Lilium, 416,50 €"
+      "Bexley Yale, 169 €"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le Heschung Lilium est dans le palier 250 à 500 €.",
      "ko": "Non : l'intrus est le Heschung Lilium à 416,50 €, dans le palier supérieur."
     }
@@ -1558,11 +1558,11 @@
     {
      "q": "Lequel est un signe de contrefaçon sur un Weston ?",
      "options": [
+      "Une empreinte dorée nette à l'intérieur",
       "Une pointure anglaise avec une lettre de largeur",
-      "Une pointure européenne seule sous la semelle",
-      "Une empreinte dorée nette à l'intérieur"
+      "Une pointure européenne seule sous la semelle"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Une pointure européenne seule, ou des pictogrammes gravés, signale une contrefaçon.",
      "ko": "Non : la pointure anglaise avec lettre et l'empreinte nette sont normales. C'est la pointure européenne seule qui alerte."
     },
@@ -1570,8 +1570,8 @@
      "q": "Combien coûte la vérification d'article de Vinted pour l'acheteur ?",
      "options": [
       "10 €",
-      "0 €",
-      "50 €"
+      "50 €",
+      "0 €"
      ],
      "bonne": 0,
      "ok": "10 € par article, port du vendeur vers le centre inclus.",
@@ -1649,9 +1649,9 @@
     {
      "q": "Ton mocassin neuf serre un peu mais tient bien au talon. Que fais-tu ?",
      "options": [
-      "Je prends une pointure au-dessus",
+      "J'ajoute une semelle",
       "Je le garde : le cuir va se détendre",
-      "J'ajoute une semelle"
+      "Je prends une pointure au-dessus"
      ],
      "bonne": 1,
      "ok": "Le cuir se détend ; un mocassin trop grand, lui, sortira du pied.",
@@ -1670,9 +1670,9 @@
     {
      "q": "Quel geste vient en premier dans la fiche de ce chapitre ?",
      "options": [
-      "Le prix",
+      "Le talon",
       "Le dessous",
-      "Le talon"
+      "Le prix"
      ],
      "bonne": 1,
      "ok": "Le dessous : la construction décide de la durée de vie.",
@@ -1700,5 +1700,6 @@
   "Chaussettes blanches : Goodreg3, CC0",
   "Jean ourlé : Dave Is Killa, CC BY-SA 4.0",
   "Chunky loafers : Allervous, CC BY-SA 4.0"
- ]
+ ],
+ "_melange": true
 }
